@@ -1,8 +1,15 @@
 {% extends "base.html" %}{% block body %}
-<form action="/upload" method="post" enctype="multipart/form-data">
+<div class="cards">{% for status in statuses %}<div class="card"><b>{{ counts.get(status, 0) }}</b>{{ status }}</div>{% endfor %}</div>
+<form action="/upload" method="post" enctype="multipart/form-data"><fieldset><legend>Upload an invoice</legend>
 <label>Client <select name="client_id">{% for c in clients %}<option value="{{ c.id }}">{{ c.name }}</option>{% endfor %}</select></label>
 <label>Invoice file <input type="file" name="file" accept=".pdf,.jpg,.jpeg,.png" required></label>
-<button>Upload invoice</button></form>
+<button>Upload invoice</button></fieldset></form>
+<form method="get"><fieldset><legend>Export approved invoices</legend>
+<label>Client <select name="client_id">{% for c in clients %}<option value="{{ c.id }}">{{ c.name }}</option>{% endfor %}</select></label>
+<label>Month <input type="month" name="month"></label>
+<button formaction="/export/invoices.csv">Invoices CSV</button>
+<button formaction="/export/tally.xml">Tally XML</button>
+<button formaction="/export/register.csv">Monthly register (month required)</button></fieldset></form>
 <table><tr><th>File<th>Client<th>Status</tr>
 {% for d in documents %}<tr><td><a href="/documents/{{ d.id }}">{{ d.filename }}</a><td>{{ d.client }}<td>{{ d.status }}</tr>
 {% else %}<tr><td colspan="3">No invoices yet. Choose a client and upload an invoice.</tr>{% endfor %}</table>

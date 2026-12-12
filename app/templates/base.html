@@ -1,6 +1,11 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <title>GST invoice inbox</title>
-<style>body{font:15px/1.5 system-ui;max-width:56rem;margin:2rem auto;padding:0 1rem;color:#172033}
+<style>body{font:15px/1.5 system-ui;max-width:80rem;margin:1.5rem auto;padding:0 1rem;color:#172033}
 a{color:#1d4ed8}table{border-collapse:collapse;width:100%;margin:1rem 0}
-th,td{border-bottom:1px solid #d5dae3;padding:.4rem;text-align:left}.error{color:#a11}</style>
+th,td{border-bottom:1px solid #d5dae3;padding:.3rem;text-align:left}.error{color:#a11}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}.viewer iframe,.viewer img{width:100%;border:1px solid #d5dae3}
+.viewer iframe{height:80vh}input[type=text]{width:100%;box-sizing:border-box;padding:.2rem}
+.cards{display:flex;flex-wrap:wrap;gap:.75rem;margin:1rem 0}.card{border:1px solid #d5dae3;border-radius:6px;padding:.5rem 1rem}
+.card b{display:block;font-size:1.5rem}fieldset{margin:1rem 0}
+@media(max-width:800px){.split{grid-template-columns:1fr}}</style>
 <h1><a href="/">GST invoice inbox</a></h1>{% block body %}{% endblock %}

@@ -1,8 +1,18 @@
-{% extends "base.html" %}{% block body %}<h2>{{ document.filename }}</h2>
+{% extends "base.html" %}{% block body %}
+<h2>{{ document.filename }} <small>({{ document.status }})</small></h2>
 {% if document.error %}<p class="error">{{ document.error }}</p>{% endif %}
-{% if problems %}<h3>Needs review</h3><ul class="error">{% for p in problems %}<li>{{ p.message }}</li>{% endfor %}</ul>{% endif %}
-{% if invoice %}<table>{% for key in invoice.keys() if key not in ("id", "document_id") %}
-<tr><th>{{ key.replace("_", " ")|capitalize|replace("gstin", "GSTIN")|replace("Cgst", "CGST")|replace("Sgst", "SGST")|replace("Igst", "IGST") }}<td>{{ invoice[key] }}</tr>{% endfor %}</table>
+<div class="split"><div class="viewer">
+{% if document.stored_name.endswith(".pdf") %}<iframe src="/documents/{{ document.id }}/file" title="Original invoice"></iframe>
+{% else %}<img src="/documents/{{ document.id }}/file" alt="Original invoice">{% endif %}</div>
+<div>{% if problems %}<h3>Needs review</h3><ul class="error">{% for p in problems %}<li>{{ p.message }}</li>{% endfor %}</ul>{% endif %}
+{% if invoice %}<form method="post" action="/documents/{{ document.id }}/edit"><table>
+{% for name, label in labels %}<tr><th><label for="{{ name }}">{{ label }}</label><td><input type="text" id="{{ name }}" name="{{ name }}" value="{{ invoice[name] }}"></tr>{% endfor %}</table>
 <table><tr><th>Description<th>HSN<th>Quantity<th>Rate<th>Amount</tr>
-{% for i in items %}<tr><td>{{ i.description }}<td>{{ i.hsn }}<td>{{ i.quantity }}<td>{{ i.rate }}<td>{{ i.amount }}</tr>{% endfor %}</table>{% endif %}
+{% for i in items %}<tr>{% for f in ("description", "hsn", "quantity", "rate", "amount") %}<td><input type="text" name="line{{ i.id }}_{{ f }}" value="{{ i[f] }}" aria-label="{{ f }}">{% endfor %}</tr>{% endfor %}</table>
+<button>Save changes and recheck</button></form>
+{% if document.status == "passed checks" %}<form method="post" action="/documents/{{ document.id }}/approve"><button>Approve invoice</button></form>
+{% elif document.status == "approved" %}<p>Approved. Editing it will remove the approval.</p>
+{% else %}<p>Fix every problem above to approve this invoice.</p>{% endif %}
+<h3>Changes</h3><table>{% for a in audit %}<tr><td>{{ a.changed_at }}<td>{{ a.username }}<td>{{ a.field }}<td>{{ a.old_value }} → {{ a.new_value }}</tr>
+{% else %}<tr><td>No edits yet.</tr>{% endfor %}</table>{% endif %}</div></div>
 {% endblock %}
