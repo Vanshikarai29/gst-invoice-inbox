@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block body %}<h2>{{ document.filename }}</h2>
+{% if document.error %}<p class="error">{{ document.error }}</p>{% endif %}
+{% if problems %}<h3>Needs review</h3><ul class="error">{% for p in problems %}<li>{{ p.message }}</li>{% endfor %}</ul>{% endif %}
+{% if invoice %}<table>{% for key in invoice.keys() if key not in ("id", "document_id") %}
+<tr><th>{{ key.replace("_", " ")|capitalize|replace("gstin", "GSTIN")|replace("Cgst", "CGST")|replace("Sgst", "SGST")|replace("Igst", "IGST") }}<td>{{ invoice[key] }}</tr>{% endfor %}</table>
+<table><tr><th>Description<th>HSN<th>Quantity<th>Rate<th>Amount</tr>
+{% for i in items %}<tr><td>{{ i.description }}<td>{{ i.hsn }}<td>{{ i.quantity }}<td>{{ i.rate }}<td>{{ i.amount }}</tr>{% endfor %}</table>{% endif %}
+{% endblock %}

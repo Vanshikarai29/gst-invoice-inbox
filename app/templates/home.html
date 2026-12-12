@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block body %}
+<form action="/upload" method="post" enctype="multipart/form-data">
+<label>Client <select name="client_id">{% for c in clients %}<option value="{{ c.id }}">{{ c.name }}</option>{% endfor %}</select></label>
+<label>Invoice file <input type="file" name="file" accept=".pdf,.jpg,.jpeg,.png" required></label>
+<button>Upload invoice</button></form>
+<table><tr><th>File<th>Client<th>Status</tr>
+{% for d in documents %}<tr><td><a href="/documents/{{ d.id }}">{{ d.filename }}</a><td>{{ d.client }}<td>{{ d.status }}</tr>
+{% else %}<tr><td colspan="3">No invoices yet. Choose a client and upload an invoice.</tr>{% endfor %}</table>
+{% endblock %}
