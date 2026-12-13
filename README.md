@@ -13,14 +13,17 @@ client data; the free tier may use content to improve Google's products. The sam
 ## Install (tested on Windows with Python 3.13 and Linux with Python 3.14)
 1. Install Python 3.12 or newer and [Tesseract](https://github.com/UB-Mannheim/tesseract/wiki)
    (Linux: `sudo apt-get install tesseract-ocr`; macOS: `brew install tesseract`).
-2. In this folder, create the environment and install packages.
-   Windows: `python -m venv .venv` then `.venv\Scripts\python -m pip install -r requirements.txt`
-   Linux/macOS: `python3 -m venv .venv` then `.venv/bin/python -m pip install -r requirements.txt`
-3. Copy `.env.example` to `.env` and put your Gemini key (from Google AI Studio) after `GEMINI_API_KEY=`.
-   On Windows, if Tesseract is not on your PATH, also set `TESSERACT_CMD`.
-4. Load the sample data: `.venv\Scripts\python -m tools.seed` (Linux/macOS: `.venv/bin/python -m tools.seed`).
-   It prints four logins with random passwords once and saves them in `data/sample-logins.txt`.
-5. Start the app: `.venv\Scripts\python -m uvicorn app.main:app --env-file .env`, then open http://127.0.0.1:8000.
+2. In this folder run one command.
+   Windows: `powershell -ExecutionPolicy Bypass -File .\setup.ps1`
+   Linux/macOS: `sh setup.sh`
+3. When asked, paste your Gemini key from Google AI Studio, or press Enter to skip it. The script creates the
+   environment, installs the packages, loads the sample data, prints four logins with random passwords once
+   (also saved in `data/sample-logins.txt`) and starts the app. Open http://127.0.0.1:8000.
+
+Next time, start it again with the same command. It skips what is already done. To do the steps by hand: create
+a virtual environment, `pip install -r requirements.txt`, copy `.env.example` to `.env` and add the key, run
+`python -m tools.seed`, then `python -m uvicorn app.main:app --env-file .env`. On Windows, set `TESSERACT_CMD` in
+`.env` if Tesseract is not on your PATH (the script does this for the default install folder).
 
 The sample invoices are loaded from the generator's known values, so they need no key. Only new uploads use Gemini.
 
