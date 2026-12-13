@@ -9,7 +9,7 @@ from fastapi.responses import FileResponse, RedirectResponse, Response
 from fastapi.templating import Jinja2Templates
 
 from app import auth, db, exports
-from app.extract import ExtractionError, document_text, extract
+from app.extract import ExtractionError, extract, read_document, repair_gstins
 from app.rules import duplicate_key, validate
 
 MAX_BYTES = 10 * 1024 * 1024
@@ -155,15 +155,19 @@ def upload(files: list[UploadFile], client_id: int = Form(), user=Depends(curren
 
 def process(document_id: int, content: bytes):
     try:
-        invoice = extract(document_text(content))
+        text, ocr_used = read_document(content)
+        invoice = extract(text)
+        repairs = repair_gstins(invoice) if ocr_used else []
     except ExtractionError as exc:
         log.warning("Document %s failed: %s", document_id, exc)
         with db.connect() as con:
             con.execute("UPDATE documents SET status = 'failed', error = ? WHERE id = ?", (str(exc), document_id))
         return
     with db.connect() as con:
-        save_invoice(con, document_id, invoice.model_dump(exclude={"line_items"}),
-                     [i.model_dump() for i in invoice.line_items])
+        invoice_id = save_invoice(con, document_id, invoice.model_dump(exclude={"line_items"}),
+                                  [i.model_dump() for i in invoice.line_items])
+        for field, old, new in repairs:
+            audit(con, invoice_id, "ocr-repair", field, old, new)
 
 
 def save_invoice(con, document_id: int, fields: dict, items: list[dict]):
@@ -174,6 +178,7 @@ def save_invoice(con, document_id: int, fields: dict, items: list[dict]):
         con.execute("INSERT INTO line_items(invoice_id, description, hsn, quantity, rate, amount) "
                     "VALUES (?, ?, ?, ?, ?, ?)", (invoice_id, *(item[f] for f in LINE_FIELDS)))
     check(con, document_id, invoice_id, fields, items)
+    return invoice_id
 
 
 def check(con, document_id: int, invoice_id: int, fields: dict, items: list[dict]):

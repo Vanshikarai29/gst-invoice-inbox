@@ -5,7 +5,7 @@ import json
 import time
 from decimal import Decimal, InvalidOperation
 
-from app.extract import ExtractionError, document_text, extract
+from app.extract import ExtractionError, extract, read_document, repair_gstins
 from app.main import INVOICE_COLUMNS
 from tools import generate
 
@@ -28,6 +28,21 @@ def lines_match(expected: list[dict], actual: list[dict]) -> bool:
         same(e[f], a[f]) for e, a in zip(expected, actual) for f in ("description", "hsn", "quantity", "rate", "amount"))
 
 
+def read_and_extract(content: bytes) -> dict:
+    """The same steps as an upload, retrying when Gemini is busy."""
+    for attempt in range(3):
+        try:
+            text, ocr_used = read_document(content)
+            invoice = extract(text)
+            if ocr_used:
+                repair_gstins(invoice)
+            return invoice.model_dump()
+        except ExtractionError:
+            if attempt == 2:
+                raise
+            time.sleep(20)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--limit", type=int, default=150)
@@ -38,7 +53,7 @@ def main():
     failed, misses = 0, []
     for row in rows:
         try:
-            got = extract(document_text((generate.OUT / row["file"]).read_bytes())).model_dump()
+            got = read_and_extract((generate.OUT / row["file"]).read_bytes())
         except ExtractionError as exc:
             failed += 1
             misses.append(f"{row['file']}: not extracted ({exc})")
