@@ -1,34 +1,65 @@
-# GST invoice inbox (Day 3)
+# GST invoice inbox
 
-Upload invoices (PDF, JPG, PNG), review them beside the original, approve, then export.
-Staff sign in and see only their own clients.
+A multi-client inbox for a CA firm's purchase invoices. Staff upload PDFs and photos, the app reads the
+fields, checks them against GST rules, shows doubtful invoices beside the original for review, and exports
+approved invoices to CSV, a monthly purchase register and a Tally voucher file.
 
-## Run
-1. Install Docker Desktop.
-2. Copy `.env.example` to `.env` and add a key from Google AI Studio.
-3. `docker compose up --build -d`
-4. `docker compose exec app python -m tools.generate`
-5. Open http://localhost:8000 and upload `samples/invoice_001.pdf`.
+Out of scope: filing returns, sales invoices, e-invoicing. Not built: a watched folder and a client
+management screen (clients are created in `app/db.py`).
 
-Without Docker on Windows: install Tesseract, set `TESSERACT_CMD` in `.env` to the full path of
-`tesseract.exe`, install `requirements.txt` in a virtual environment and run
-`python -m uvicorn app.main:app --env-file .env`.
+**Privacy.** Invoice text is sent to Google's Gemini API to be read. Use a key and plan whose terms suit
+client data; the free tier may use content to improve Google's products. The sample invoices are synthetic.
 
-Tests: `docker compose exec app python -m pytest`
+## Install (tested on Windows with Python 3.13 and Linux with Python 3.14)
+1. Install Python 3.12 or newer and [Tesseract](https://github.com/UB-Mannheim/tesseract/wiki)
+   (Linux: `sudo apt-get install tesseract-ocr`; macOS: `brew install tesseract`).
+2. In this folder, create the environment and install packages.
+   Windows: `python -m venv .venv` then `.venv\Scripts\python -m pip install -r requirements.txt`
+   Linux/macOS: `python3 -m venv .venv` then `.venv/bin/python -m pip install -r requirements.txt`
+3. Copy `.env.example` to `.env` and put your Gemini key (from Google AI Studio) after `GEMINI_API_KEY=`.
+   On Windows, if Tesseract is not on your PATH, also set `TESSERACT_CMD`.
+4. Load the sample data: `.venv\Scripts\python -m tools.seed` (Linux/macOS: `.venv/bin/python -m tools.seed`).
+   It prints four logins with random passwords once and saves them in `data/sample-logins.txt`.
+5. Start the app: `.venv\Scripts\python -m uvicorn app.main:app --env-file .env`, then open http://127.0.0.1:8000.
 
-## Review and export
-Open an invoice to see the original beside its fields. Edit any field and choose **Save changes and recheck**;
-every change is written to the audit log. Only invoices that pass every check can be approved.
-Exports on the home page contain approved invoices only: invoices CSV, monthly purchase register (month
-required) and a Tally Purchase voucher file. In Tally, create the ledgers Purchases, Input CGST, Input SGST,
-Input IGST and Round Off, plus one ledger per supplier named exactly as in the export, before importing.
+The sample invoices are loaded from the generator's known values, so they need no key. Only new uploads use Gemini.
 
-## Sign in and staff
-`python -m tools.seed` creates the sample clients, the sample invoices and four logins (`admin`, `asha`,
-`bharat`, `chitra`) with random passwords, printed once and saved in `data/sample-logins.txt`. Docker runs it
-on start. Add a real staff member with `python -m app.auth NAME --client "Client name"`; use `--admin` for
-someone who may open every client. After five wrong passwords a username is locked for five minutes.
+## Use
+1. Sign in. `admin` sees every client; `asha`, `bharat` and `chitra` see only their own client.
+2. Upload PDFs, JPGs or PNGs (up to 10 MB each, several at once). The home page counts invoices by status.
+3. Open an invoice. The original is on the left, the fields on the right, and each failed check is explained.
+   Edit any field and choose **Save changes and recheck**. Every edit is recorded under **Changes** with who made it.
+4. When an invoice has no problems, choose **Approve invoice**. Editing an approved invoice removes the approval.
+5. Export approved invoices for a client and month: invoices CSV, monthly register (month required) or Tally XML.
 
-## Check accuracy and health
-`python -m tools.accuracy` extracts the sample files with Gemini and writes `samples/accuracy_report.md`.
-`/health` reports whether the app is up.
+Checks: GSTIN format and check digit, buyer GSTIN against the client, state code, CGST plus SGST versus IGST,
+line amounts, taxable value, round off, total, and duplicates (same supplier, number and April-March year).
+After OCR, look-alike characters in a GSTIN (such as O and 0) are fixed only when the check digit confirms it;
+the fix is logged as `ocr-repair` and flagged on the page. About 4% of GSTINs that were genuinely wrong could be
+changed this way in a test, so always compare a flagged GSTIN with the original.
+
+**Tally.** Create the ledgers Purchases, Input CGST, Input SGST, Input IGST and Round Off, and one ledger per
+supplier named exactly as exported, before importing. The XML is checked by tests for structure and balanced
+vouchers. It has not been imported into Tally.
+
+## Staff and settings
+Add staff with `python -m app.auth NAME --client "Client name"` (`--admin` for all clients). Five wrong passwords
+lock a username for five minutes. `/health` reports whether the app is up.
+
+## Tests and accuracy
+`python -m pytest` runs the automated tests. `python -m tools.accuracy` measures field accuracy on the 150 samples with
+Gemini; the latest result is in `docs/accuracy_report.md`. It was measured on synthetic invoices, and the OCR
+settings were tuned on them, so real phone photos will be less accurate.
+
+## Troubleshooting
+- *Gemini is busy (HTTP 503) or over quota:* wait a minute and upload again.
+- *Tesseract is not installed or TESSERACT_CMD is wrong:* install it, or set the full path in `.env`.
+- *Lost the sample passwords:* delete the `data` folder and run `tools.seed` again.
+- *Port 8000 in use:* add `--port 8001` to the start command.
+
+## Uninstall
+Stop the app and delete this folder, which holds the virtual environment, the database and uploaded files.
+
+## Docker (not verified)
+`docker compose up --build` is written to install, seed and start everything, but I could not verify it:
+package downloads failed inside Docker builds in my test environment. The Python install above is the tested route.

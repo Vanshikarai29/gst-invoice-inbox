@@ -10,7 +10,7 @@ from tools.generate import make_invoice
 @pytest.fixture
 def setup(tmp_path, monkeypatch):
     monkeypatch.setattr(db, "DATA_DIR", tmp_path)
-    auth._failures.clear()
+    auth._failures.clear()  # one test locks a username out; start every test unlocked
     db.initialise()
     with db.connect() as con:
         auth.create_user(con, "asha", "asha-password", ["Asha Traders"])
@@ -93,3 +93,25 @@ def test_rejects_fake_and_oversized_files(setup):
         big = client.post("/upload", data={"client_id": asha},
                           files={"files": ("x.pdf", b"%PDF-" + b"0" * (main.MAX_BYTES + 1))})
         assert big.status_code == 413
+
+
+def test_errors_are_readable_pages(setup):
+    client, asha, _ = setup
+    with client:
+        sign_in(client, "asha")
+        missing = client.get("/documents/9999")
+        assert missing.status_code == 404 and "text/html" in missing.headers["content-type"]
+        assert "Document not found." in missing.text
+        fake = client.post("/upload", data={"client_id": asha}, files={"files": ("x.pdf", b"not a pdf")})
+        assert "not a PDF, JPG or PNG file" in fake.text
+        assert "Choose a month" in client.get(f"/export/register.csv?client_id={asha}").text
+
+
+def test_list_filters_and_pages(setup):
+    client, _, _ = setup
+    with client:
+        sign_in(client, "asha")
+        assert "a.pdf" in client.get("/?status=passed%20checks").text or "a.pdf" in client.get("/?status=needs%20review").text
+        assert "No invoices with this status." in client.get("/?status=approved").text
+        assert client.get("/?page=99").status_code == 200
+        assert client.get("/?status=nonsense").status_code == 200

@@ -6,7 +6,7 @@ th,td{border-bottom:1px solid #d5dae3;padding:.3rem;text-align:left}.error{color
 .split{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}.viewer iframe,.viewer img{width:100%;border:1px solid #d5dae3}
 .viewer iframe{height:80vh}input[type=text]{width:100%;box-sizing:border-box;padding:.2rem}
 .cards{display:flex;flex-wrap:wrap;gap:.75rem;margin:1rem 0}.card{border:1px solid #d5dae3;border-radius:6px;padding:.5rem 1rem}
-.card b{display:block;font-size:1.5rem}fieldset{margin:1rem 0}
+a.card{text-decoration:none;color:inherit}.card b{display:block;font-size:1.5rem}fieldset{margin:1rem 0}
 @media(max-width:800px){.split{grid-template-columns:1fr}}</style>
 <h1><a href="/">GST invoice inbox</a></h1>
 {% if user %}<form method="post" action="/logout">Signed in as {{ user.username }} <button>Sign out</button></form>{% endif %}{% block body %}{% endblock %}

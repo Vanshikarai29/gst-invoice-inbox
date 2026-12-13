@@ -5,14 +5,19 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 
 from fastapi import Depends, FastAPI, Form, HTTPException, Request, UploadFile
+from fastapi.exceptions import RequestValidationError
 from fastapi.responses import FileResponse, RedirectResponse, Response
 from fastapi.templating import Jinja2Templates
+from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from app import auth, db, exports
 from app.extract import ExtractionError, extract, read_document, repair_gstins
 from app.rules import duplicate_key, validate
 
 MAX_BYTES = 10 * 1024 * 1024
+PAGE_SIZE = 25
+TITLES = {404: "Not found", 409: "Not possible yet", 413: "File too large", 415: "File not supported",
+          422: "Check the form"}
 STATUSES = ["processing", "needs review", "passed checks", "approved", "failed"]
 MEDIA = {"pdf": "application/pdf", "jpg": "image/jpeg", "png": "image/png"}
 KINDS = {b"%PDF-": "pdf", b"\xff\xd8\xff": "jpg", b"\x89PNG": "png"}
@@ -43,6 +48,29 @@ class LoginRequired(Exception):
 @app.exception_handler(LoginRequired)
 def send_to_login(_request, _exc):
     return RedirectResponse("/login", status_code=303)
+
+
+def error_page(request: Request, status: int, message: str):
+    return templates.TemplateResponse(request, "error.html", {
+        "title": TITLES.get(status, "Something went wrong"), "message": message}, status_code=status)
+
+
+@app.exception_handler(StarletteHTTPException)
+def show_http_error(request: Request, exc: StarletteHTTPException):
+    return error_page(request, exc.status_code, str(exc.detail))
+
+
+@app.exception_handler(RequestValidationError)
+def show_form_error(request: Request, _exc: RequestValidationError):
+    if request.url.path.endswith("register.csv"):
+        return error_page(request, 422, "Choose a month for the monthly purchase register.")
+    return error_page(request, 422, "Some information was missing or not valid. Go back and check the form.")
+
+
+@app.exception_handler(Exception)
+def show_unexpected_error(request: Request, exc: Exception):
+    log.exception("Unexpected error on %s", request.url.path)
+    return error_page(request, 500, "The app hit an unexpected problem. Try again, and tell your administrator if it repeats.")
 
 
 @app.middleware("http")
@@ -114,17 +142,23 @@ def logout(request: Request):
 
 
 @app.get("/")
-def home(request: Request, user=Depends(current_user)):
-    ids, where = user["clients"], f"client_id IN ({marks(user['clients'])})"
+def home(request: Request, page: int = 1, status: str = "", user=Depends(current_user)):
+    ids, page = user["clients"], max(page, 1)
+    where, params = f"d.client_id IN ({marks(ids)})", list(ids)
+    if status in STATUSES:
+        where, params = where + " AND d.status = ?", params + [status]
     with db.connect() as con:
         clients = con.execute(f"SELECT * FROM clients WHERE id IN ({marks(ids)}) ORDER BY name", ids).fetchall()
+        total = con.execute(f"SELECT COUNT(*) FROM documents d WHERE {where}", params).fetchone()[0]
         documents = con.execute(
             f"SELECT d.*, c.name AS client FROM documents d JOIN clients c ON c.id = d.client_id "
-            f"WHERE d.{where} ORDER BY d.id DESC LIMIT 50", ids).fetchall()
+            f"WHERE {where} ORDER BY d.id DESC LIMIT ? OFFSET ?", (*params, PAGE_SIZE, (page - 1) * PAGE_SIZE)).fetchall()
         counts = {r[0]: r[1] for r in con.execute(
-            f"SELECT status, COUNT(*) FROM documents WHERE {where} GROUP BY status", ids)}
+            f"SELECT status, COUNT(*) FROM documents d WHERE d.client_id IN ({marks(ids)}) GROUP BY status", ids)}
     return templates.TemplateResponse(request, "home.html", {
-        "user": user, "clients": clients, "documents": documents, "counts": counts, "statuses": STATUSES})
+        "user": user, "clients": clients, "documents": documents, "counts": counts, "statuses": STATUSES,
+        "status": status if status in STATUSES else "", "page": page, "total": total,
+        "pages": max(-(-total // PAGE_SIZE), 1)})
 
 
 @app.post("/upload")

@@ -1,5 +1,5 @@
 {% extends "base.html" %}{% block body %}
-<div class="cards">{% for status in statuses %}<div class="card"><b>{{ counts.get(status, 0) }}</b>{{ status }}</div>{% endfor %}</div>
+<div class="cards">{% for s in statuses %}<a class="card" href="/?status={{ s|urlencode }}"><b>{{ counts.get(s, 0) }}</b>{{ s }}</a>{% endfor %}</div>
 <form action="/upload" method="post" enctype="multipart/form-data"><fieldset><legend>Upload an invoice</legend>
 <label>Client <select name="client_id">{% for c in clients %}<option value="{{ c.id }}">{{ c.name }}</option>{% endfor %}</select></label>
 <label>Invoice file <input type="file" name="files" accept=".pdf,.jpg,.jpeg,.png" multiple required></label>
@@ -10,7 +10,11 @@
 <button formaction="/export/invoices.csv">Invoices CSV</button>
 <button formaction="/export/tally.xml">Tally XML</button>
 <button formaction="/export/register.csv">Monthly register (month required)</button></fieldset></form>
+{% if status %}<p>Showing only <b>{{ status }}</b> invoices. <a href="/">Show all</a></p>{% endif %}
 <table><tr><th>File<th>Client<th>Status</tr>
 {% for d in documents %}<tr><td><a href="/documents/{{ d.id }}">{{ d.filename }}</a><td>{{ d.client }}<td>{{ d.status }}</tr>
-{% else %}<tr><td colspan="3">No invoices yet. Choose a client and upload an invoice.</tr>{% endfor %}</table>
+{% else %}<tr><td colspan="3">{% if status %}No invoices with this status.{% else %}No invoices yet. Choose a client and upload an invoice.{% endif %}</tr>{% endfor %}</table>
+{% if pages > 1 %}<p>Page {{ page }} of {{ pages }} ({{ total }} invoices)
+{% if page > 1 %}<a href="/?page={{ page - 1 }}{% if status %}&status={{ status|urlencode }}{% endif %}">Previous</a>{% endif %}
+{% if page < pages %}<a href="/?page={{ page + 1 }}{% if status %}&status={{ status|urlencode }}{% endif %}">Next</a>{% endif %}</p>{% endif %}
 {% endblock %}
