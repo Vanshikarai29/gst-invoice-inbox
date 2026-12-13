@@ -4,7 +4,8 @@
 <div class="split"><div class="viewer">
 {% if document.stored_name.endswith(".pdf") %}<iframe src="/documents/{{ document.id }}/file#toolbar=0&navpanes=0" title="Original invoice"></iframe>
 {% else %}<img src="/documents/{{ document.id }}/file" alt="Original invoice">{% endif %}</div>
-<div>{% if problems %}<h3>Needs review</h3><ul class="error">{% for p in problems %}<li>{{ p.message }}</li>{% endfor %}</ul>{% endif %}
+<div>{% if audit|selectattr("username", "equalto", "ocr-repair")|list %}<p class="error"><b>A GSTIN was corrected after reading the image.</b> Check it against the original on the left.</p>{% endif %}
+{% if problems %}<h3>Needs review</h3><ul class="error">{% for p in problems %}<li>{{ p.message }}</li>{% endfor %}</ul>{% endif %}
 {% if invoice %}<form method="post" action="/documents/{{ document.id }}/edit"><table>
 {% for name, label in labels %}<tr><th><label for="{{ name }}">{{ label }}</label><td><input type="text" id="{{ name }}" name="{{ name }}" value="{{ invoice[name] }}"></tr>{% endfor %}</table>
 <table><tr><th>Description<th>HSN<th>Quantity<th>Rate<th>Amount</tr>

@@ -8,6 +8,8 @@ def test_look_alike_characters_are_fixed_when_the_check_digit_agrees():
     assert repair("27AABCC9012M12K") == "27AABCC9012M1ZK"
     assert repair("O9AABCA1234F1Z7") == "09AABCA1234F1Z7"
     assert repair("27AAACS 1002A1ZC") == "27AAACS1002A1ZC"
+    assert repair("O9AAACM1000A1ZI") == "09AAACM1000A1ZI"  # one swap beats the ambiguous 1/I choices
+    assert repair("OQAAACM1000A1ZI") == "09AAACM1000A1ZI"
 
 
 def test_valid_and_unfixable_values_are_left_alone():
