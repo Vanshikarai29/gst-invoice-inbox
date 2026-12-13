@@ -1,7 +1,7 @@
 # GST invoice inbox (Day 3)
 
 Upload invoices (PDF, JPG, PNG), review them beside the original, approve, then export.
-Not built yet: logins and per-client access.
+Staff sign in and see only their own clients.
 
 ## Run
 1. Install Docker Desktop.
@@ -22,3 +22,13 @@ every change is written to the audit log. Only invoices that pass every check ca
 Exports on the home page contain approved invoices only: invoices CSV, monthly purchase register (month
 required) and a Tally Purchase voucher file. In Tally, create the ledgers Purchases, Input CGST, Input SGST,
 Input IGST and Round Off, plus one ledger per supplier named exactly as in the export, before importing.
+
+## Sign in and staff
+`python -m tools.seed` creates the sample clients, the sample invoices and four logins (`admin`, `asha`,
+`bharat`, `chitra`) with random passwords, printed once and saved in `data/sample-logins.txt`. Docker runs it
+on start. Add a real staff member with `python -m app.auth NAME --client "Client name"`; use `--admin` for
+someone who may open every client. After five wrong passwords a username is locked for five minutes.
+
+## Check accuracy and health
+`python -m tools.accuracy` extracts the sample files with Gemini and writes `samples/accuracy_report.md`.
+`/health` reports whether the app is up.

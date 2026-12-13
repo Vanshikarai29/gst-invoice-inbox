@@ -2,7 +2,7 @@
 <div class="cards">{% for status in statuses %}<div class="card"><b>{{ counts.get(status, 0) }}</b>{{ status }}</div>{% endfor %}</div>
 <form action="/upload" method="post" enctype="multipart/form-data"><fieldset><legend>Upload an invoice</legend>
 <label>Client <select name="client_id">{% for c in clients %}<option value="{{ c.id }}">{{ c.name }}</option>{% endfor %}</select></label>
-<label>Invoice file <input type="file" name="file" accept=".pdf,.jpg,.jpeg,.png" required></label>
+<label>Invoice file <input type="file" name="files" accept=".pdf,.jpg,.jpeg,.png" multiple required></label>
 <button>Upload invoice</button></fieldset></form>
 <form method="get"><fieldset><legend>Export approved invoices</legend>
 <label>Client <select name="client_id">{% for c in clients %}<option value="{{ c.id }}">{{ c.name }}</option>{% endfor %}</select></label>
