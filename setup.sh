@@ -7,7 +7,11 @@ command -v python3 >/dev/null 2>&1 || { echo "Python 3.12 or newer is required: 
 python3 -c "import sys; sys.exit(0 if sys.version_info >= (3, 12) else 1)" || { echo "Python 3.12 or newer is required."; exit 1; }
 command -v tesseract >/dev/null 2>&1 || echo "Warning: Tesseract is not installed, so photos and scans will fail. Linux: sudo apt-get install tesseract-ocr. macOS: brew install tesseract."
 
-[ -d .venv ] || python3 -m venv .venv
+if [ ! -x .venv/bin/python ]; then
+  echo "Creating the environment (this can take a minute; please wait)..."
+  rm -rf .venv
+  python3 -m venv .venv
+fi
 echo "Installing packages (the first run takes a minute)..."
 .venv/bin/python -m pip install --quiet -r requirements.txt
 

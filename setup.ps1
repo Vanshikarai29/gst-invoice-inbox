@@ -9,7 +9,11 @@ if (-not (Get-Command python -ErrorAction SilentlyContinue)) { throw "Python 3.1
 python -c "import sys; sys.exit(0 if sys.version_info >= (3, 12) else 1)"
 if ($LASTEXITCODE -ne 0) { throw "Python 3.12 or newer is required." }
 
-if (-not (Test-Path .venv)) { python -m venv .venv; Check "Creating the environment" }
+if (-not (Test-Path .venv\Scripts\python.exe)) {
+    Write-Host "Creating the environment (this can take a minute; please wait)..."
+    if (Test-Path .venv) { Remove-Item -Recurse -Force .venv }
+    python -m venv .venv; Check "Creating the environment"
+}
 Write-Host "Installing packages (the first run takes a minute)..."
 .venv\Scripts\python -m pip install --quiet -r requirements.txt
 Check "Installing packages"
