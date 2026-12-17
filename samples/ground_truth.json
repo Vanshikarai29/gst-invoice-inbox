@@ -1,0 +1,5336 @@
+[
+ {
+  "file": "invoice_001.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0001",
+   "invoice_date": "2026-07-17",
+   "place_of_supply": "09",
+   "taxable_value": "22292.04",
+   "cgst": "2006.28",
+   "sgst": "2006.28",
+   "igst": "0.00",
+   "round_off": "0.40",
+   "total": "26305.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "8",
+     "rate": "837.78",
+     "amount": "6702.24"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "20",
+     "rate": "779.49",
+     "amount": "15589.80"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_002.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0002",
+   "invoice_date": "2026-10-27",
+   "place_of_supply": "07",
+   "taxable_value": "5248.52",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "944.74",
+   "round_off": "-0.26",
+   "total": "6193.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "8",
+     "rate": "53.32",
+     "amount": "426.56"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "20",
+     "rate": "155.80",
+     "amount": "3116.00"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "4",
+     "rate": "426.49",
+     "amount": "1705.96"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_003.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0003",
+   "invoice_date": "2026-06-29",
+   "place_of_supply": "27",
+   "taxable_value": "8516.52",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1532.98",
+   "round_off": "0.50",
+   "total": "10050.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "11",
+     "rate": "325.54",
+     "amount": "3580.94"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "13",
+     "rate": "379.66",
+     "amount": "4935.58"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_004.pdf",
+  "client": "Asha Traders",
+  "planted_error": "bad_checksum",
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZO",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0004",
+   "invoice_date": "2026-06-14",
+   "place_of_supply": "09",
+   "taxable_value": "15437.22",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2778.70",
+   "round_off": "0.08",
+   "total": "18216.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "11",
+     "rate": "167.52",
+     "amount": "1842.72"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "18",
+     "rate": "755.25",
+     "amount": "13594.50"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_005.jpg",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0005",
+   "invoice_date": "2026-07-18",
+   "place_of_supply": "07",
+   "taxable_value": "8385.41",
+   "cgst": "754.69",
+   "sgst": "754.69",
+   "igst": "0.00",
+   "round_off": "0.21",
+   "total": "9895.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "1",
+     "rate": "533.45",
+     "amount": "533.45"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "12",
+     "rate": "654.33",
+     "amount": "7851.96"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_006.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0006",
+   "invoice_date": "2026-11-03",
+   "place_of_supply": "27",
+   "taxable_value": "29985.64",
+   "cgst": "2698.71",
+   "sgst": "2698.71",
+   "igst": "0.00",
+   "round_off": "-0.06",
+   "total": "35383.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "17",
+     "rate": "836.64",
+     "amount": "14222.88"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "16",
+     "rate": "571.86",
+     "amount": "9149.76"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "17",
+     "rate": "389.00",
+     "amount": "6613.00"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_007.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0007",
+   "invoice_date": "2026-07-30",
+   "place_of_supply": "09",
+   "taxable_value": "15962.43",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2873.24",
+   "round_off": "0.33",
+   "total": "18836.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "5",
+     "rate": "114.07",
+     "amount": "570.35"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "17",
+     "rate": "184.44",
+     "amount": "3135.48"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "20",
+     "rate": "612.83",
+     "amount": "12256.60"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_008.pdf",
+  "client": "Bharat Foods",
+  "planted_error": "tax_split",
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0008",
+   "invoice_date": "2026-08-22",
+   "place_of_supply": "07",
+   "taxable_value": "16800.57",
+   "cgst": "1512.05",
+   "sgst": "1512.05",
+   "igst": "0.00",
+   "round_off": "0.33",
+   "total": "19825.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "15",
+     "rate": "665.25",
+     "amount": "9978.75"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "18",
+     "rate": "378.99",
+     "amount": "6821.82"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_009.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0009",
+   "invoice_date": "2026-05-09",
+   "place_of_supply": "27",
+   "taxable_value": "8536.13",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1536.50",
+   "round_off": "0.37",
+   "total": "10073.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "14",
+     "rate": "315.46",
+     "amount": "4416.44"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "10",
+     "rate": "402.63",
+     "amount": "4026.30"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "1",
+     "rate": "93.39",
+     "amount": "93.39"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_010.jpg",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0010",
+   "invoice_date": "2026-10-24",
+   "place_of_supply": "09",
+   "taxable_value": "25250.62",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "4545.12",
+   "round_off": "0.26",
+   "total": "29796.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "7",
+     "rate": "390.93",
+     "amount": "2736.51"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "16",
+     "rate": "661.65",
+     "amount": "10586.40"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "17",
+     "rate": "701.63",
+     "amount": "11927.71"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_011.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0011",
+   "invoice_date": "2026-11-21",
+   "place_of_supply": "07",
+   "taxable_value": "7148.35",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1286.70",
+   "round_off": "-0.05",
+   "total": "8435.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "11",
+     "rate": "649.85",
+     "amount": "7148.35"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_012.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": "wrong_total",
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0012",
+   "invoice_date": "2026-04-17",
+   "place_of_supply": "27",
+   "taxable_value": "13841.08",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2491.40",
+   "round_off": "-0.48",
+   "total": "16432.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "15",
+     "rate": "289.92",
+     "amount": "4348.80"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "14",
+     "rate": "678.02",
+     "amount": "9492.28"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_013.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0013",
+   "invoice_date": "2026-07-25",
+   "place_of_supply": "09",
+   "taxable_value": "4605.78",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "829.04",
+   "round_off": "0.18",
+   "total": "5435.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "4",
+     "rate": "305.04",
+     "amount": "1220.16"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "14",
+     "rate": "241.83",
+     "amount": "3385.62"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_014.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0014",
+   "invoice_date": "2026-08-18",
+   "place_of_supply": "07",
+   "taxable_value": "12165.75",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2189.84",
+   "round_off": "0.41",
+   "total": "14356.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "15",
+     "rate": "811.05",
+     "amount": "12165.75"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_015.jpg",
+  "client": "Chitra Textiles",
+  "planted_error": "duplicate",
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0009",
+   "invoice_date": "2026-05-09",
+   "place_of_supply": "27",
+   "taxable_value": "8536.13",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1536.50",
+   "round_off": "0.37",
+   "total": "10073.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "14",
+     "rate": "315.46",
+     "amount": "4416.44"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "10",
+     "rate": "402.63",
+     "amount": "4026.30"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "1",
+     "rate": "93.39",
+     "amount": "93.39"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_016.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0016",
+   "invoice_date": "2026-04-02",
+   "place_of_supply": "09",
+   "taxable_value": "12440.14",
+   "cgst": "1119.61",
+   "sgst": "1119.61",
+   "igst": "0.00",
+   "round_off": "-0.36",
+   "total": "14679.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "20",
+     "rate": "108.53",
+     "amount": "2170.60"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "18",
+     "rate": "401.97",
+     "amount": "7235.46"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "12",
+     "rate": "252.84",
+     "amount": "3034.08"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_017.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0017",
+   "invoice_date": "2026-11-11",
+   "place_of_supply": "07",
+   "taxable_value": "23459.08",
+   "cgst": "2111.32",
+   "sgst": "2111.32",
+   "igst": "0.00",
+   "round_off": "0.28",
+   "total": "27682.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "18",
+     "rate": "342.19",
+     "amount": "6159.42"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "16",
+     "rate": "820.61",
+     "amount": "13129.76"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "5",
+     "rate": "833.98",
+     "amount": "4169.90"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_018.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0018",
+   "invoice_date": "2026-07-09",
+   "place_of_supply": "27",
+   "taxable_value": "19965.94",
+   "cgst": "1796.93",
+   "sgst": "1796.93",
+   "igst": "0.00",
+   "round_off": "0.20",
+   "total": "23560.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "6",
+     "rate": "227.40",
+     "amount": "1364.40"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "19",
+     "rate": "451.08",
+     "amount": "8570.52"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "17",
+     "rate": "590.06",
+     "amount": "10031.02"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_019.pdf",
+  "client": "Asha Traders",
+  "planted_error": "bad_checksum",
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZJ",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0019",
+   "invoice_date": "2026-06-30",
+   "place_of_supply": "09",
+   "taxable_value": "13358.23",
+   "cgst": "1202.24",
+   "sgst": "1202.24",
+   "igst": "0.00",
+   "round_off": "0.29",
+   "total": "15763.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "4",
+     "rate": "560.32",
+     "amount": "2241.28"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "3",
+     "rate": "117.33",
+     "amount": "351.99"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "12",
+     "rate": "897.08",
+     "amount": "10764.96"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_020.jpg",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0020",
+   "invoice_date": "2026-09-22",
+   "place_of_supply": "07",
+   "taxable_value": "7673.60",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1381.24",
+   "round_off": "0.16",
+   "total": "9055.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "16",
+     "rate": "479.60",
+     "amount": "7673.60"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_021.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0021",
+   "invoice_date": "2026-09-06",
+   "place_of_supply": "27",
+   "taxable_value": "11988.45",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2157.92",
+   "round_off": "-0.37",
+   "total": "14146.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "15",
+     "rate": "799.23",
+     "amount": "11988.45"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_022.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0022",
+   "invoice_date": "2026-07-21",
+   "place_of_supply": "09",
+   "taxable_value": "5462.10",
+   "cgst": "491.59",
+   "sgst": "491.59",
+   "igst": "0.00",
+   "round_off": "-0.28",
+   "total": "6445.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "17",
+     "rate": "321.30",
+     "amount": "5462.10"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_023.pdf",
+  "client": "Bharat Foods",
+  "planted_error": "tax_split",
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0023",
+   "invoice_date": "2026-05-21",
+   "place_of_supply": "07",
+   "taxable_value": "3534.14",
+   "cgst": "318.07",
+   "sgst": "318.07",
+   "igst": "0.00",
+   "round_off": "-0.28",
+   "total": "4170.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "3",
+     "rate": "767.42",
+     "amount": "2302.26"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "13",
+     "rate": "94.76",
+     "amount": "1231.88"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_024.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0024",
+   "invoice_date": "2026-07-25",
+   "place_of_supply": "27",
+   "taxable_value": "2036.88",
+   "cgst": "183.32",
+   "sgst": "183.32",
+   "igst": "0.00",
+   "round_off": "0.48",
+   "total": "2404.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "18",
+     "rate": "113.16",
+     "amount": "2036.88"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_025.jpg",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0025",
+   "invoice_date": "2026-09-13",
+   "place_of_supply": "09",
+   "taxable_value": "219.26",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "39.46",
+   "round_off": "0.28",
+   "total": "259.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "1",
+     "rate": "219.26",
+     "amount": "219.26"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_026.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0026",
+   "invoice_date": "2026-06-09",
+   "place_of_supply": "07",
+   "taxable_value": "3366.84",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "606.04",
+   "round_off": "0.12",
+   "total": "3973.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "6",
+     "rate": "561.14",
+     "amount": "3366.84"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_027.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": "wrong_total",
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0027",
+   "invoice_date": "2026-08-06",
+   "place_of_supply": "27",
+   "taxable_value": "12223.78",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2200.28",
+   "round_off": "-0.06",
+   "total": "14524.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "10",
+     "rate": "295.36",
+     "amount": "2953.60"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "12",
+     "rate": "278.97",
+     "amount": "3347.64"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "9",
+     "rate": "658.06",
+     "amount": "5922.54"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_028.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0028",
+   "invoice_date": "2026-05-01",
+   "place_of_supply": "09",
+   "taxable_value": "18161.22",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "3269.02",
+   "round_off": "-0.24",
+   "total": "21430.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "11",
+     "rate": "730.70",
+     "amount": "8037.70"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "16",
+     "rate": "632.72",
+     "amount": "10123.52"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_029.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0029",
+   "invoice_date": "2026-08-18",
+   "place_of_supply": "07",
+   "taxable_value": "8819.54",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1587.52",
+   "round_off": "-0.06",
+   "total": "10407.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "8",
+     "rate": "56.43",
+     "amount": "451.44"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "3",
+     "rate": "645.21",
+     "amount": "1935.63"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "11",
+     "rate": "584.77",
+     "amount": "6432.47"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_030.jpg",
+  "client": "Chitra Textiles",
+  "planted_error": "duplicate",
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0024",
+   "invoice_date": "2026-07-25",
+   "place_of_supply": "27",
+   "taxable_value": "2036.88",
+   "cgst": "183.32",
+   "sgst": "183.32",
+   "igst": "0.00",
+   "round_off": "0.48",
+   "total": "2404.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "18",
+     "rate": "113.16",
+     "amount": "2036.88"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_031.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0031",
+   "invoice_date": "2026-06-30",
+   "place_of_supply": "09",
+   "taxable_value": "3065.52",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "551.80",
+   "round_off": "-0.32",
+   "total": "3617.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "12",
+     "rate": "255.46",
+     "amount": "3065.52"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_032.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0032",
+   "invoice_date": "2026-06-15",
+   "place_of_supply": "07",
+   "taxable_value": "28232.35",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "5081.82",
+   "round_off": "-0.17",
+   "total": "33314.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "20",
+     "rate": "417.62",
+     "amount": "8352.40"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "18",
+     "rate": "794.54",
+     "amount": "14301.72"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "7",
+     "rate": "796.89",
+     "amount": "5578.23"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_033.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0033",
+   "invoice_date": "2026-05-14",
+   "place_of_supply": "27",
+   "taxable_value": "4068.76",
+   "cgst": "366.19",
+   "sgst": "366.19",
+   "igst": "0.00",
+   "round_off": "-0.14",
+   "total": "4801.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "4",
+     "rate": "395.65",
+     "amount": "1582.60"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "4",
+     "rate": "621.54",
+     "amount": "2486.16"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_034.pdf",
+  "client": "Asha Traders",
+  "planted_error": "bad_checksum",
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZJ",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0034",
+   "invoice_date": "2026-06-14",
+   "place_of_supply": "09",
+   "taxable_value": "9938.37",
+   "cgst": "894.45",
+   "sgst": "894.45",
+   "igst": "0.00",
+   "round_off": "-0.27",
+   "total": "11727.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "4",
+     "rate": "714.04",
+     "amount": "2856.16"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "11",
+     "rate": "412.78",
+     "amount": "4540.58"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "19",
+     "rate": "133.77",
+     "amount": "2541.63"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_035.jpg",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0035",
+   "invoice_date": "2026-04-04",
+   "place_of_supply": "07",
+   "taxable_value": "1191.69",
+   "cgst": "107.25",
+   "sgst": "107.25",
+   "igst": "0.00",
+   "round_off": "-0.19",
+   "total": "1406.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "9",
+     "rate": "132.41",
+     "amount": "1191.69"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_036.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0036",
+   "invoice_date": "2026-05-02",
+   "place_of_supply": "27",
+   "taxable_value": "1889.45",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "340.10",
+   "round_off": "0.45",
+   "total": "2230.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "4",
+     "rate": "358.31",
+     "amount": "1433.24"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "1",
+     "rate": "456.21",
+     "amount": "456.21"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_037.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0037",
+   "invoice_date": "2026-09-03",
+   "place_of_supply": "09",
+   "taxable_value": "20721.01",
+   "cgst": "1864.89",
+   "sgst": "1864.89",
+   "igst": "0.00",
+   "round_off": "0.21",
+   "total": "24451.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "15",
+     "rate": "845.94",
+     "amount": "12689.10"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "20",
+     "rate": "99.82",
+     "amount": "1996.40"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "13",
+     "rate": "464.27",
+     "amount": "6035.51"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_038.pdf",
+  "client": "Bharat Foods",
+  "planted_error": "tax_split",
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0038",
+   "invoice_date": "2026-04-15",
+   "place_of_supply": "07",
+   "taxable_value": "18693.79",
+   "cgst": "1682.44",
+   "sgst": "1682.44",
+   "igst": "0.00",
+   "round_off": "0.33",
+   "total": "22059.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "12",
+     "rate": "707.01",
+     "amount": "8484.12"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "9",
+     "rate": "559.93",
+     "amount": "5039.37"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "10",
+     "rate": "517.03",
+     "amount": "5170.30"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_039.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0039",
+   "invoice_date": "2026-08-28",
+   "place_of_supply": "27",
+   "taxable_value": "13032.96",
+   "cgst": "1172.97",
+   "sgst": "1172.97",
+   "igst": "0.00",
+   "round_off": "0.10",
+   "total": "15379.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "11",
+     "rate": "429.52",
+     "amount": "4724.72"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "4",
+     "rate": "439.20",
+     "amount": "1756.80"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "14",
+     "rate": "467.96",
+     "amount": "6551.44"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_040.jpg",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0040",
+   "invoice_date": "2026-05-03",
+   "place_of_supply": "09",
+   "taxable_value": "5661.60",
+   "cgst": "509.54",
+   "sgst": "509.54",
+   "igst": "0.00",
+   "round_off": "0.32",
+   "total": "6681.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "4",
+     "rate": "262.49",
+     "amount": "1049.96"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "20",
+     "rate": "210.80",
+     "amount": "4216.00"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "4",
+     "rate": "98.91",
+     "amount": "395.64"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_041.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0041",
+   "invoice_date": "2026-07-06",
+   "place_of_supply": "07",
+   "taxable_value": "21639.79",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "3895.16",
+   "round_off": "0.05",
+   "total": "25535.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "14",
+     "rate": "807.76",
+     "amount": "11308.64"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "5",
+     "rate": "516.57",
+     "amount": "2582.85"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "14",
+     "rate": "553.45",
+     "amount": "7748.30"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_042.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": "wrong_total",
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0042",
+   "invoice_date": "2026-09-17",
+   "place_of_supply": "27",
+   "taxable_value": "3022.67",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "544.08",
+   "round_off": "0.25",
+   "total": "3667.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "5",
+     "rate": "290.47",
+     "amount": "1452.35"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "18",
+     "rate": "87.24",
+     "amount": "1570.32"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_043.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0043",
+   "invoice_date": "2026-08-01",
+   "place_of_supply": "09",
+   "taxable_value": "8651.21",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1557.22",
+   "round_off": "-0.43",
+   "total": "10208.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "5",
+     "rate": "349.17",
+     "amount": "1745.85"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "1",
+     "rate": "71.75",
+     "amount": "71.75"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "9",
+     "rate": "759.29",
+     "amount": "6833.61"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_044.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0044",
+   "invoice_date": "2026-04-10",
+   "place_of_supply": "07",
+   "taxable_value": "7826.17",
+   "cgst": "704.36",
+   "sgst": "704.36",
+   "igst": "0.00",
+   "round_off": "0.11",
+   "total": "9235.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "19",
+     "rate": "167.23",
+     "amount": "3177.37"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "6",
+     "rate": "774.80",
+     "amount": "4648.80"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_045.jpg",
+  "client": "Chitra Textiles",
+  "planted_error": "duplicate",
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0039",
+   "invoice_date": "2026-08-28",
+   "place_of_supply": "27",
+   "taxable_value": "13032.96",
+   "cgst": "1172.97",
+   "sgst": "1172.97",
+   "igst": "0.00",
+   "round_off": "0.10",
+   "total": "15379.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "11",
+     "rate": "429.52",
+     "amount": "4724.72"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "4",
+     "rate": "439.20",
+     "amount": "1756.80"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "14",
+     "rate": "467.96",
+     "amount": "6551.44"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_046.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0046",
+   "invoice_date": "2026-04-15",
+   "place_of_supply": "09",
+   "taxable_value": "5463.90",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "983.50",
+   "round_off": "-0.40",
+   "total": "6447.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "2",
+     "rate": "64.95",
+     "amount": "129.90"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "8",
+     "rate": "666.75",
+     "amount": "5334.00"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_047.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0047",
+   "invoice_date": "2026-07-05",
+   "place_of_supply": "07",
+   "taxable_value": "15110.54",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2719.90",
+   "round_off": "-0.44",
+   "total": "17830.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "12",
+     "rate": "354.75",
+     "amount": "4257.00"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "18",
+     "rate": "411.44",
+     "amount": "7405.92"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "11",
+     "rate": "313.42",
+     "amount": "3447.62"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_048.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0048",
+   "invoice_date": "2026-05-19",
+   "place_of_supply": "27",
+   "taxable_value": "20809.09",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "3745.64",
+   "round_off": "0.27",
+   "total": "24555.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "18",
+     "rate": "671.36",
+     "amount": "12084.48"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "19",
+     "rate": "459.19",
+     "amount": "8724.61"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_049.pdf",
+  "client": "Asha Traders",
+  "planted_error": "bad_checksum",
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZJ",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0049",
+   "invoice_date": "2026-05-15",
+   "place_of_supply": "09",
+   "taxable_value": "12238.36",
+   "cgst": "1101.45",
+   "sgst": "1101.45",
+   "igst": "0.00",
+   "round_off": "-0.26",
+   "total": "14441.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "1",
+     "rate": "514.56",
+     "amount": "514.56"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "17",
+     "rate": "585.20",
+     "amount": "9948.40"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "2",
+     "rate": "887.70",
+     "amount": "1775.40"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_050.jpg",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0050",
+   "invoice_date": "2026-05-26",
+   "place_of_supply": "07",
+   "taxable_value": "1659.40",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "298.70",
+   "round_off": "-0.10",
+   "total": "1958.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "5",
+     "rate": "182.05",
+     "amount": "910.25"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "1",
+     "rate": "749.15",
+     "amount": "749.15"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_051.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0051",
+   "invoice_date": "2026-04-27",
+   "place_of_supply": "27",
+   "taxable_value": "29335.61",
+   "cgst": "2640.20",
+   "sgst": "2640.20",
+   "igst": "0.00",
+   "round_off": "-0.01",
+   "total": "34616.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "13",
+     "rate": "756.45",
+     "amount": "9833.85"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "17",
+     "rate": "894.16",
+     "amount": "15200.72"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "6",
+     "rate": "716.84",
+     "amount": "4301.04"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_052.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0052",
+   "invoice_date": "2026-08-19",
+   "place_of_supply": "09",
+   "taxable_value": "6334.38",
+   "cgst": "570.09",
+   "sgst": "570.09",
+   "igst": "0.00",
+   "round_off": "0.44",
+   "total": "7475.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "13",
+     "rate": "487.26",
+     "amount": "6334.38"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_053.pdf",
+  "client": "Bharat Foods",
+  "planted_error": "tax_split",
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0053",
+   "invoice_date": "2026-06-13",
+   "place_of_supply": "07",
+   "taxable_value": "10196.62",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1835.40",
+   "round_off": "-0.02",
+   "total": "12032.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "6",
+     "rate": "433.92",
+     "amount": "2603.52"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "10",
+     "rate": "759.31",
+     "amount": "7593.10"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_054.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0054",
+   "invoice_date": "2026-04-03",
+   "place_of_supply": "27",
+   "taxable_value": "6128.57",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1103.14",
+   "round_off": "0.29",
+   "total": "7232.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "7",
+     "rate": "875.51",
+     "amount": "6128.57"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_055.jpg",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0055",
+   "invoice_date": "2026-08-17",
+   "place_of_supply": "09",
+   "taxable_value": "9213.84",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1658.50",
+   "round_off": "-0.34",
+   "total": "10872.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "18",
+     "rate": "273.98",
+     "amount": "4931.64"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "17",
+     "rate": "88.68",
+     "amount": "1507.56"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "6",
+     "rate": "462.44",
+     "amount": "2774.64"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_056.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0056",
+   "invoice_date": "2026-04-17",
+   "place_of_supply": "07",
+   "taxable_value": "540.93",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "97.36",
+   "round_off": "-0.29",
+   "total": "638.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "1",
+     "rate": "540.93",
+     "amount": "540.93"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_057.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": "wrong_total",
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0057",
+   "invoice_date": "2026-04-28",
+   "place_of_supply": "27",
+   "taxable_value": "18717.84",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "3369.22",
+   "round_off": "-0.06",
+   "total": "22187.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "20",
+     "rate": "849.56",
+     "amount": "16991.20"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "8",
+     "rate": "215.83",
+     "amount": "1726.64"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_058.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0058",
+   "invoice_date": "2026-09-13",
+   "place_of_supply": "09",
+   "taxable_value": "14027.35",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2524.92",
+   "round_off": "-0.27",
+   "total": "16552.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "13",
+     "rate": "394.15",
+     "amount": "5123.95"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "20",
+     "rate": "445.17",
+     "amount": "8903.40"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_059.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0059",
+   "invoice_date": "2026-10-30",
+   "place_of_supply": "07",
+   "taxable_value": "9467.14",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1704.08",
+   "round_off": "-0.22",
+   "total": "11171.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "4",
+     "rate": "778.22",
+     "amount": "3112.88"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "17",
+     "rate": "373.78",
+     "amount": "6354.26"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_060.jpg",
+  "client": "Chitra Textiles",
+  "planted_error": "duplicate",
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0054",
+   "invoice_date": "2026-04-03",
+   "place_of_supply": "27",
+   "taxable_value": "6128.57",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1103.14",
+   "round_off": "0.29",
+   "total": "7232.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "7",
+     "rate": "875.51",
+     "amount": "6128.57"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_061.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0061",
+   "invoice_date": "2026-06-23",
+   "place_of_supply": "09",
+   "taxable_value": "8238.10",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1482.86",
+   "round_off": "0.04",
+   "total": "9721.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "3",
+     "rate": "698.56",
+     "amount": "2095.68"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "10",
+     "rate": "397.73",
+     "amount": "3977.30"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "8",
+     "rate": "270.64",
+     "amount": "2165.12"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_062.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0062",
+   "invoice_date": "2026-05-27",
+   "place_of_supply": "07",
+   "taxable_value": "16949.31",
+   "cgst": "1525.44",
+   "sgst": "1525.44",
+   "igst": "0.00",
+   "round_off": "-0.19",
+   "total": "20000.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "16",
+     "rate": "578.31",
+     "amount": "9252.96"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "11",
+     "rate": "281.66",
+     "amount": "3098.26"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "7",
+     "rate": "656.87",
+     "amount": "4598.09"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_063.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0063",
+   "invoice_date": "2026-07-23",
+   "place_of_supply": "27",
+   "taxable_value": "12220.18",
+   "cgst": "1099.82",
+   "sgst": "1099.82",
+   "igst": "0.00",
+   "round_off": "0.18",
+   "total": "14420.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "19",
+     "rate": "550.20",
+     "amount": "10453.80"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "7",
+     "rate": "252.34",
+     "amount": "1766.38"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_064.pdf",
+  "client": "Asha Traders",
+  "planted_error": "bad_checksum",
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZD",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0064",
+   "invoice_date": "2026-06-07",
+   "place_of_supply": "09",
+   "taxable_value": "11901.45",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2142.26",
+   "round_off": "0.29",
+   "total": "14044.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "9",
+     "rate": "481.19",
+     "amount": "4330.71"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "4",
+     "rate": "469.47",
+     "amount": "1877.88"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "9",
+     "rate": "632.54",
+     "amount": "5692.86"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_065.jpg",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0065",
+   "invoice_date": "2026-08-26",
+   "place_of_supply": "07",
+   "taxable_value": "10337.65",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1860.78",
+   "round_off": "-0.43",
+   "total": "12198.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "11",
+     "rate": "238.04",
+     "amount": "2618.44"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "18",
+     "rate": "211.52",
+     "amount": "3807.36"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "9",
+     "rate": "434.65",
+     "amount": "3911.85"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_066.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0066",
+   "invoice_date": "2026-11-19",
+   "place_of_supply": "27",
+   "taxable_value": "9674.42",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1741.40",
+   "round_off": "0.18",
+   "total": "11416.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "14",
+     "rate": "491.49",
+     "amount": "6880.86"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "4",
+     "rate": "698.39",
+     "amount": "2793.56"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_067.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0067",
+   "invoice_date": "2026-04-03",
+   "place_of_supply": "09",
+   "taxable_value": "15808.39",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2845.52",
+   "round_off": "0.09",
+   "total": "18654.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "12",
+     "rate": "899.64",
+     "amount": "10795.68"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "11",
+     "rate": "128.68",
+     "amount": "1415.48"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "13",
+     "rate": "276.71",
+     "amount": "3597.23"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_068.pdf",
+  "client": "Bharat Foods",
+  "planted_error": "tax_split",
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0068",
+   "invoice_date": "2026-06-26",
+   "place_of_supply": "07",
+   "taxable_value": "31693.60",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "5704.84",
+   "round_off": "-0.44",
+   "total": "37398.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "11",
+     "rate": "808.84",
+     "amount": "8897.24"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "20",
+     "rate": "593.45",
+     "amount": "11869.00"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "16",
+     "rate": "682.96",
+     "amount": "10927.36"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_069.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0069",
+   "invoice_date": "2026-06-23",
+   "place_of_supply": "27",
+   "taxable_value": "1608.44",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "289.52",
+   "round_off": "0.04",
+   "total": "1898.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "4",
+     "rate": "402.11",
+     "amount": "1608.44"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_070.jpg",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0070",
+   "invoice_date": "2026-09-07",
+   "place_of_supply": "09",
+   "taxable_value": "7020.15",
+   "cgst": "631.81",
+   "sgst": "631.81",
+   "igst": "0.00",
+   "round_off": "0.23",
+   "total": "8284.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "17",
+     "rate": "412.95",
+     "amount": "7020.15"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_071.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0071",
+   "invoice_date": "2026-09-03",
+   "place_of_supply": "07",
+   "taxable_value": "9537.58",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1716.76",
+   "round_off": "-0.34",
+   "total": "11254.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "4",
+     "rate": "254.24",
+     "amount": "1016.96"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "11",
+     "rate": "337.57",
+     "amount": "3713.27"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "15",
+     "rate": "320.49",
+     "amount": "4807.35"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_072.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": "wrong_total",
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0072",
+   "invoice_date": "2026-08-24",
+   "place_of_supply": "27",
+   "taxable_value": "1604.70",
+   "cgst": "144.42",
+   "sgst": "144.42",
+   "igst": "0.00",
+   "round_off": "0.46",
+   "total": "1994.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "10",
+     "rate": "160.47",
+     "amount": "1604.70"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_073.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0073",
+   "invoice_date": "2026-10-05",
+   "place_of_supply": "09",
+   "taxable_value": "6548.30",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1178.70",
+   "round_off": "0.00",
+   "total": "7727.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "1",
+     "rate": "405.04",
+     "amount": "405.04"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "14",
+     "rate": "108.29",
+     "amount": "1516.06"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "6",
+     "rate": "771.20",
+     "amount": "4627.20"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_074.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0074",
+   "invoice_date": "2026-06-28",
+   "place_of_supply": "07",
+   "taxable_value": "5503.30",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "990.60",
+   "round_off": "0.10",
+   "total": "6494.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "11",
+     "rate": "500.30",
+     "amount": "5503.30"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_075.jpg",
+  "client": "Chitra Textiles",
+  "planted_error": "duplicate",
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0069",
+   "invoice_date": "2026-06-23",
+   "place_of_supply": "27",
+   "taxable_value": "1608.44",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "289.52",
+   "round_off": "0.04",
+   "total": "1898.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "4",
+     "rate": "402.11",
+     "amount": "1608.44"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_076.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0076",
+   "invoice_date": "2026-04-06",
+   "place_of_supply": "09",
+   "taxable_value": "4477.16",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "805.88",
+   "round_off": "-0.04",
+   "total": "5283.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "9",
+     "rate": "98.12",
+     "amount": "883.08"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "16",
+     "rate": "224.63",
+     "amount": "3594.08"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_077.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0077",
+   "invoice_date": "2026-11-02",
+   "place_of_supply": "07",
+   "taxable_value": "10215.41",
+   "cgst": "919.39",
+   "sgst": "919.39",
+   "igst": "0.00",
+   "round_off": "-0.19",
+   "total": "12054.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "7",
+     "rate": "531.74",
+     "amount": "3722.18"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "9",
+     "rate": "721.47",
+     "amount": "6493.23"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_078.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0078",
+   "invoice_date": "2026-10-03",
+   "place_of_supply": "27",
+   "taxable_value": "4183.92",
+   "cgst": "376.55",
+   "sgst": "376.55",
+   "igst": "0.00",
+   "round_off": "-0.02",
+   "total": "4937.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "19",
+     "rate": "121.02",
+     "amount": "2299.38"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "14",
+     "rate": "134.61",
+     "amount": "1884.54"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_079.pdf",
+  "client": "Asha Traders",
+  "planted_error": "bad_checksum",
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZD",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0079",
+   "invoice_date": "2026-08-04",
+   "place_of_supply": "09",
+   "taxable_value": "25391.29",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "4570.44",
+   "round_off": "0.27",
+   "total": "29962.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "20",
+     "rate": "168.90",
+     "amount": "3378.00"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "17",
+     "rate": "734.77",
+     "amount": "12491.09"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "20",
+     "rate": "476.11",
+     "amount": "9522.20"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_080.jpg",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0080",
+   "invoice_date": "2026-11-09",
+   "place_of_supply": "07",
+   "taxable_value": "17133.74",
+   "cgst": "1542.04",
+   "sgst": "1542.04",
+   "igst": "0.00",
+   "round_off": "0.18",
+   "total": "20218.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "3",
+     "rate": "786.68",
+     "amount": "2360.04"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "6",
+     "rate": "387.49",
+     "amount": "2324.94"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "17",
+     "rate": "732.28",
+     "amount": "12448.76"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_081.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0081",
+   "invoice_date": "2026-08-10",
+   "place_of_supply": "27",
+   "taxable_value": "16289.20",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2932.06",
+   "round_off": "-0.26",
+   "total": "19221.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "8",
+     "rate": "324.81",
+     "amount": "2598.48"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "14",
+     "rate": "715.89",
+     "amount": "10022.46"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "17",
+     "rate": "215.78",
+     "amount": "3668.26"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_082.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0082",
+   "invoice_date": "2026-09-14",
+   "place_of_supply": "09",
+   "taxable_value": "9707.06",
+   "cgst": "873.64",
+   "sgst": "873.64",
+   "igst": "0.00",
+   "round_off": "-0.34",
+   "total": "11454.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "5",
+     "rate": "782.54",
+     "amount": "3912.70"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "11",
+     "rate": "526.76",
+     "amount": "5794.36"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_083.pdf",
+  "client": "Bharat Foods",
+  "planted_error": "tax_split",
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0083",
+   "invoice_date": "2026-04-16",
+   "place_of_supply": "07",
+   "taxable_value": "20650.55",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "3717.10",
+   "round_off": "0.35",
+   "total": "24368.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "20",
+     "rate": "772.61",
+     "amount": "15452.20"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "5",
+     "rate": "238.71",
+     "amount": "1193.55"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "5",
+     "rate": "800.96",
+     "amount": "4004.80"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_084.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0084",
+   "invoice_date": "2026-05-06",
+   "place_of_supply": "27",
+   "taxable_value": "2846.00",
+   "cgst": "256.14",
+   "sgst": "256.14",
+   "igst": "0.00",
+   "round_off": "-0.28",
+   "total": "3358.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "10",
+     "rate": "284.60",
+     "amount": "2846.00"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_085.jpg",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0085",
+   "invoice_date": "2026-07-15",
+   "place_of_supply": "09",
+   "taxable_value": "6290.82",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1132.34",
+   "round_off": "-0.16",
+   "total": "7423.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "15",
+     "rate": "270.58",
+     "amount": "4058.70"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "6",
+     "rate": "120.31",
+     "amount": "721.86"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "6",
+     "rate": "251.71",
+     "amount": "1510.26"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_086.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0086",
+   "invoice_date": "2026-05-10",
+   "place_of_supply": "07",
+   "taxable_value": "20782.21",
+   "cgst": "1870.40",
+   "sgst": "1870.40",
+   "igst": "0.00",
+   "round_off": "-0.01",
+   "total": "24523.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "17",
+     "rate": "527.30",
+     "amount": "8964.10"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "18",
+     "rate": "170.57",
+     "amount": "3070.26"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "15",
+     "rate": "583.19",
+     "amount": "8747.85"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_087.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": "wrong_total",
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0087",
+   "invoice_date": "2026-07-30",
+   "place_of_supply": "27",
+   "taxable_value": "1747.26",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "314.50",
+   "round_off": "0.24",
+   "total": "2162.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "17",
+     "rate": "102.78",
+     "amount": "1747.26"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_088.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0088",
+   "invoice_date": "2026-11-03",
+   "place_of_supply": "09",
+   "taxable_value": "9817.08",
+   "cgst": "883.54",
+   "sgst": "883.54",
+   "igst": "0.00",
+   "round_off": "-0.16",
+   "total": "11584.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "12",
+     "rate": "818.09",
+     "amount": "9817.08"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_089.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0089",
+   "invoice_date": "2026-05-22",
+   "place_of_supply": "07",
+   "taxable_value": "14081.93",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2534.74",
+   "round_off": "0.33",
+   "total": "16617.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "6",
+     "rate": "709.63",
+     "amount": "4257.78"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "7",
+     "rate": "168.03",
+     "amount": "1176.21"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "14",
+     "rate": "617.71",
+     "amount": "8647.94"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_090.jpg",
+  "client": "Chitra Textiles",
+  "planted_error": "duplicate",
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0084",
+   "invoice_date": "2026-05-06",
+   "place_of_supply": "27",
+   "taxable_value": "2846.00",
+   "cgst": "256.14",
+   "sgst": "256.14",
+   "igst": "0.00",
+   "round_off": "-0.28",
+   "total": "3358.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "10",
+     "rate": "284.60",
+     "amount": "2846.00"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_091.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0091",
+   "invoice_date": "2026-07-05",
+   "place_of_supply": "09",
+   "taxable_value": "5260.80",
+   "cgst": "473.47",
+   "sgst": "473.47",
+   "igst": "0.00",
+   "round_off": "0.26",
+   "total": "6208.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "16",
+     "rate": "328.80",
+     "amount": "5260.80"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_092.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0092",
+   "invoice_date": "2026-09-03",
+   "place_of_supply": "07",
+   "taxable_value": "24379.59",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "4388.32",
+   "round_off": "0.09",
+   "total": "28768.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "12",
+     "rate": "324.17",
+     "amount": "3890.04"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "10",
+     "rate": "874.89",
+     "amount": "8748.90"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "15",
+     "rate": "782.71",
+     "amount": "11740.65"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_093.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0093",
+   "invoice_date": "2026-10-11",
+   "place_of_supply": "27",
+   "taxable_value": "1412.95",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "254.34",
+   "round_off": "-0.29",
+   "total": "1667.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "7",
+     "rate": "201.85",
+     "amount": "1412.95"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_094.pdf",
+  "client": "Asha Traders",
+  "planted_error": "bad_checksum",
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZJ",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0094",
+   "invoice_date": "2026-07-20",
+   "place_of_supply": "09",
+   "taxable_value": "7334.50",
+   "cgst": "660.11",
+   "sgst": "660.11",
+   "igst": "0.00",
+   "round_off": "0.28",
+   "total": "8655.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "4",
+     "rate": "275.60",
+     "amount": "1102.40"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "7",
+     "rate": "890.30",
+     "amount": "6232.10"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_095.jpg",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0095",
+   "invoice_date": "2026-04-03",
+   "place_of_supply": "07",
+   "taxable_value": "10701.60",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1926.28",
+   "round_off": "0.12",
+   "total": "12628.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "9",
+     "rate": "426.32",
+     "amount": "3836.88"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "12",
+     "rate": "572.06",
+     "amount": "6864.72"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_096.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0096",
+   "invoice_date": "2026-05-27",
+   "place_of_supply": "27",
+   "taxable_value": "4871.95",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "876.96",
+   "round_off": "0.09",
+   "total": "5749.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "5",
+     "rate": "190.85",
+     "amount": "954.25"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "5",
+     "rate": "783.54",
+     "amount": "3917.70"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_097.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0097",
+   "invoice_date": "2026-07-28",
+   "place_of_supply": "09",
+   "taxable_value": "9977.04",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1795.86",
+   "round_off": "0.10",
+   "total": "11773.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "18",
+     "rate": "477.62",
+     "amount": "8597.16"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "9",
+     "rate": "153.32",
+     "amount": "1379.88"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_098.pdf",
+  "client": "Bharat Foods",
+  "planted_error": "tax_split",
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0098",
+   "invoice_date": "2026-08-30",
+   "place_of_supply": "07",
+   "taxable_value": "4261.76",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "767.12",
+   "round_off": "0.12",
+   "total": "5029.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "9",
+     "rate": "438.96",
+     "amount": "3950.64"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "2",
+     "rate": "155.56",
+     "amount": "311.12"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_099.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0099",
+   "invoice_date": "2026-04-28",
+   "place_of_supply": "27",
+   "taxable_value": "11846.10",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2132.30",
+   "round_off": "-0.40",
+   "total": "13978.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "15",
+     "rate": "789.74",
+     "amount": "11846.10"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_100.jpg",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0100",
+   "invoice_date": "2026-04-27",
+   "place_of_supply": "09",
+   "taxable_value": "4179.17",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "752.26",
+   "round_off": "-0.43",
+   "total": "4931.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "18",
+     "rate": "78.79",
+     "amount": "1418.22"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "5",
+     "rate": "467.35",
+     "amount": "2336.75"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "5",
+     "rate": "84.84",
+     "amount": "424.20"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_101.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0101",
+   "invoice_date": "2026-06-18",
+   "place_of_supply": "07",
+   "taxable_value": "8792.83",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1582.70",
+   "round_off": "0.47",
+   "total": "10376.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "3",
+     "rate": "838.99",
+     "amount": "2516.97"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "17",
+     "rate": "206.86",
+     "amount": "3516.62"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "11",
+     "rate": "250.84",
+     "amount": "2759.24"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_102.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": "wrong_total",
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0102",
+   "invoice_date": "2026-07-12",
+   "place_of_supply": "27",
+   "taxable_value": "5518.35",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "993.30",
+   "round_off": "0.35",
+   "total": "6612.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "15",
+     "rate": "367.89",
+     "amount": "5518.35"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_103.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0103",
+   "invoice_date": "2026-10-14",
+   "place_of_supply": "09",
+   "taxable_value": "16315.20",
+   "cgst": "1468.37",
+   "sgst": "1468.37",
+   "igst": "0.00",
+   "round_off": "0.06",
+   "total": "19252.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "16",
+     "rate": "376.65",
+     "amount": "6026.40"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "20",
+     "rate": "291.54",
+     "amount": "5830.80"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "15",
+     "rate": "297.20",
+     "amount": "4458.00"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_104.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0104",
+   "invoice_date": "2026-08-14",
+   "place_of_supply": "07",
+   "taxable_value": "7827.59",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1408.96",
+   "round_off": "0.45",
+   "total": "9237.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "17",
+     "rate": "71.42",
+     "amount": "1214.14"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "16",
+     "rate": "336.47",
+     "amount": "5383.52"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "13",
+     "rate": "94.61",
+     "amount": "1229.93"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_105.jpg",
+  "client": "Chitra Textiles",
+  "planted_error": "duplicate",
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0099",
+   "invoice_date": "2026-04-28",
+   "place_of_supply": "27",
+   "taxable_value": "11846.10",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2132.30",
+   "round_off": "-0.40",
+   "total": "13978.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "15",
+     "rate": "789.74",
+     "amount": "11846.10"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_106.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0106",
+   "invoice_date": "2026-06-30",
+   "place_of_supply": "09",
+   "taxable_value": "7147.39",
+   "cgst": "643.27",
+   "sgst": "643.27",
+   "igst": "0.00",
+   "round_off": "0.07",
+   "total": "8434.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "9",
+     "rate": "615.85",
+     "amount": "5542.65"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "19",
+     "rate": "84.46",
+     "amount": "1604.74"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_107.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0107",
+   "invoice_date": "2026-07-13",
+   "place_of_supply": "07",
+   "taxable_value": "11958.96",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2152.62",
+   "round_off": "0.42",
+   "total": "14112.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "7",
+     "rate": "818.82",
+     "amount": "5731.74"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "3",
+     "rate": "777.00",
+     "amount": "2331.00"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "6",
+     "rate": "649.37",
+     "amount": "3896.22"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_108.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0108",
+   "invoice_date": "2026-06-02",
+   "place_of_supply": "27",
+   "taxable_value": "748.28",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "134.70",
+   "round_off": "0.02",
+   "total": "883.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "13",
+     "rate": "57.56",
+     "amount": "748.28"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_109.pdf",
+  "client": "Asha Traders",
+  "planted_error": "bad_checksum",
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZJ",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0109",
+   "invoice_date": "2026-06-08",
+   "place_of_supply": "09",
+   "taxable_value": "4426.56",
+   "cgst": "398.39",
+   "sgst": "398.39",
+   "igst": "0.00",
+   "round_off": "-0.34",
+   "total": "5223.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "6",
+     "rate": "737.76",
+     "amount": "4426.56"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_110.jpg",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0110",
+   "invoice_date": "2026-05-26",
+   "place_of_supply": "07",
+   "taxable_value": "585.78",
+   "cgst": "52.72",
+   "sgst": "52.72",
+   "igst": "0.00",
+   "round_off": "-0.22",
+   "total": "691.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "6",
+     "rate": "97.63",
+     "amount": "585.78"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_111.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0111",
+   "invoice_date": "2026-11-26",
+   "place_of_supply": "27",
+   "taxable_value": "24582.46",
+   "cgst": "2212.42",
+   "sgst": "2212.42",
+   "igst": "0.00",
+   "round_off": "-0.30",
+   "total": "29007.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "18",
+     "rate": "96.62",
+     "amount": "1739.16"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "12",
+     "rate": "662.07",
+     "amount": "7944.84"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "17",
+     "rate": "876.38",
+     "amount": "14898.46"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_112.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0112",
+   "invoice_date": "2026-06-14",
+   "place_of_supply": "09",
+   "taxable_value": "1785.92",
+   "cgst": "160.73",
+   "sgst": "160.73",
+   "igst": "0.00",
+   "round_off": "-0.38",
+   "total": "2107.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "16",
+     "rate": "111.62",
+     "amount": "1785.92"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_113.pdf",
+  "client": "Bharat Foods",
+  "planted_error": "tax_split",
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0113",
+   "invoice_date": "2026-05-23",
+   "place_of_supply": "07",
+   "taxable_value": "1247.55",
+   "cgst": "112.28",
+   "sgst": "112.28",
+   "igst": "0.00",
+   "round_off": "-0.11",
+   "total": "1472.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "3",
+     "rate": "415.85",
+     "amount": "1247.55"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_114.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0114",
+   "invoice_date": "2026-05-13",
+   "place_of_supply": "27",
+   "taxable_value": "8537.74",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1536.80",
+   "round_off": "0.46",
+   "total": "10075.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "16",
+     "rate": "389.92",
+     "amount": "6238.72"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "3",
+     "rate": "766.34",
+     "amount": "2299.02"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_115.jpg",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0115",
+   "invoice_date": "2026-07-28",
+   "place_of_supply": "09",
+   "taxable_value": "15882.14",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2858.78",
+   "round_off": "0.08",
+   "total": "18741.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "2",
+     "rate": "759.97",
+     "amount": "1519.94"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "12",
+     "rate": "349.23",
+     "amount": "4190.76"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "18",
+     "rate": "565.08",
+     "amount": "10171.44"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_116.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0116",
+   "invoice_date": "2026-04-23",
+   "place_of_supply": "07",
+   "taxable_value": "10121.80",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1821.92",
+   "round_off": "0.28",
+   "total": "11944.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "13",
+     "rate": "778.60",
+     "amount": "10121.80"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_117.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": "wrong_total",
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0117",
+   "invoice_date": "2026-07-12",
+   "place_of_supply": "27",
+   "taxable_value": "16090.35",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2896.26",
+   "round_off": "0.39",
+   "total": "19087.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "8",
+     "rate": "265.73",
+     "amount": "2125.84"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "18",
+     "rate": "311.30",
+     "amount": "5603.40"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "17",
+     "rate": "491.83",
+     "amount": "8361.11"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_118.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0118",
+   "invoice_date": "2026-11-07",
+   "place_of_supply": "09",
+   "taxable_value": "5958.41",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1072.52",
+   "round_off": "0.07",
+   "total": "7031.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "3",
+     "rate": "74.82",
+     "amount": "224.46"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "12",
+     "rate": "147.40",
+     "amount": "1768.80"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "5",
+     "rate": "793.03",
+     "amount": "3965.15"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_119.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0119",
+   "invoice_date": "2026-05-15",
+   "place_of_supply": "07",
+   "taxable_value": "2362.80",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "425.30",
+   "round_off": "-0.10",
+   "total": "2788.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "5",
+     "rate": "472.56",
+     "amount": "2362.80"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_120.jpg",
+  "client": "Chitra Textiles",
+  "planted_error": "duplicate",
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0114",
+   "invoice_date": "2026-05-13",
+   "place_of_supply": "27",
+   "taxable_value": "8537.74",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1536.80",
+   "round_off": "0.46",
+   "total": "10075.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "16",
+     "rate": "389.92",
+     "amount": "6238.72"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "3",
+     "rate": "766.34",
+     "amount": "2299.02"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_121.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0121",
+   "invoice_date": "2026-09-26",
+   "place_of_supply": "09",
+   "taxable_value": "2176.46",
+   "cgst": "195.88",
+   "sgst": "195.88",
+   "igst": "0.00",
+   "round_off": "-0.22",
+   "total": "2568.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "13",
+     "rate": "167.42",
+     "amount": "2176.46"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_122.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0122",
+   "invoice_date": "2026-07-06",
+   "place_of_supply": "07",
+   "taxable_value": "4467.51",
+   "cgst": "402.08",
+   "sgst": "402.08",
+   "igst": "0.00",
+   "round_off": "0.33",
+   "total": "5272.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "3",
+     "rate": "824.97",
+     "amount": "2474.91"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "1",
+     "rate": "380.68",
+     "amount": "380.68"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "8",
+     "rate": "201.49",
+     "amount": "1611.92"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_123.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0123",
+   "invoice_date": "2026-06-27",
+   "place_of_supply": "27",
+   "taxable_value": "7550.62",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1359.12",
+   "round_off": "0.26",
+   "total": "8910.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "10",
+     "rate": "746.32",
+     "amount": "7463.20"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "1",
+     "rate": "87.42",
+     "amount": "87.42"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_124.pdf",
+  "client": "Asha Traders",
+  "planted_error": "bad_checksum",
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZD",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0124",
+   "invoice_date": "2026-04-25",
+   "place_of_supply": "09",
+   "taxable_value": "12348.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2222.64",
+   "round_off": "0.36",
+   "total": "14571.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "15",
+     "rate": "823.20",
+     "amount": "12348.00"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_125.jpg",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0125",
+   "invoice_date": "2026-06-19",
+   "place_of_supply": "07",
+   "taxable_value": "15656.81",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2818.22",
+   "round_off": "-0.03",
+   "total": "18475.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "4",
+     "rate": "138.49",
+     "amount": "553.96"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "5",
+     "rate": "55.21",
+     "amount": "276.05"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "20",
+     "rate": "741.34",
+     "amount": "14826.80"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_126.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0126",
+   "invoice_date": "2026-05-09",
+   "place_of_supply": "27",
+   "taxable_value": "8746.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1574.28",
+   "round_off": "-0.28",
+   "total": "10320.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "20",
+     "rate": "437.30",
+     "amount": "8746.00"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_127.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0127",
+   "invoice_date": "2026-10-25",
+   "place_of_supply": "09",
+   "taxable_value": "12316.94",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2217.04",
+   "round_off": "0.02",
+   "total": "14534.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "19",
+     "rate": "209.23",
+     "amount": "3975.37"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "4",
+     "rate": "348.08",
+     "amount": "1392.32"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "11",
+     "rate": "631.75",
+     "amount": "6949.25"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_128.pdf",
+  "client": "Bharat Foods",
+  "planted_error": "tax_split",
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0128",
+   "invoice_date": "2026-10-07",
+   "place_of_supply": "07",
+   "taxable_value": "12307.59",
+   "cgst": "1107.68",
+   "sgst": "1107.68",
+   "igst": "0.00",
+   "round_off": "0.05",
+   "total": "14523.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "15",
+     "rate": "439.80",
+     "amount": "6597.00"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "9",
+     "rate": "634.51",
+     "amount": "5710.59"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_129.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0129",
+   "invoice_date": "2026-08-19",
+   "place_of_supply": "27",
+   "taxable_value": "6385.16",
+   "cgst": "574.66",
+   "sgst": "574.66",
+   "igst": "0.00",
+   "round_off": "-0.48",
+   "total": "7534.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "11",
+     "rate": "270.40",
+     "amount": "2974.40"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "4",
+     "rate": "852.69",
+     "amount": "3410.76"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_130.jpg",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0130",
+   "invoice_date": "2026-05-28",
+   "place_of_supply": "09",
+   "taxable_value": "5787.00",
+   "cgst": "520.83",
+   "sgst": "520.83",
+   "igst": "0.00",
+   "round_off": "0.34",
+   "total": "6829.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "10",
+     "rate": "578.70",
+     "amount": "5787.00"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_131.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0131",
+   "invoice_date": "2026-06-25",
+   "place_of_supply": "07",
+   "taxable_value": "8630.94",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1553.56",
+   "round_off": "0.50",
+   "total": "10185.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "8",
+     "rate": "554.83",
+     "amount": "4438.64"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "5",
+     "rate": "838.46",
+     "amount": "4192.30"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_132.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": "wrong_total",
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0132",
+   "invoice_date": "2026-06-02",
+   "place_of_supply": "27",
+   "taxable_value": "26452.37",
+   "cgst": "2380.71",
+   "sgst": "2380.71",
+   "igst": "0.00",
+   "round_off": "0.21",
+   "total": "31314.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "18",
+     "rate": "755.46",
+     "amount": "13598.28"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "13",
+     "rate": "395.57",
+     "amount": "5142.41"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "12",
+     "rate": "642.64",
+     "amount": "7711.68"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_133.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0133",
+   "invoice_date": "2026-07-06",
+   "place_of_supply": "09",
+   "taxable_value": "17242.68",
+   "cgst": "1551.84",
+   "sgst": "1551.84",
+   "igst": "0.00",
+   "round_off": "-0.36",
+   "total": "20346.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "10",
+     "rate": "272.60",
+     "amount": "2726.00"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "14",
+     "rate": "810.82",
+     "amount": "11351.48"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "5",
+     "rate": "633.04",
+     "amount": "3165.20"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_134.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0134",
+   "invoice_date": "2026-08-10",
+   "place_of_supply": "07",
+   "taxable_value": "10715.00",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "1928.70",
+   "round_off": "0.30",
+   "total": "12644.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "20",
+     "rate": "452.55",
+     "amount": "9051.00"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "2",
+     "rate": "832.00",
+     "amount": "1664.00"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_135.jpg",
+  "client": "Chitra Textiles",
+  "planted_error": "duplicate",
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0129",
+   "invoice_date": "2026-08-19",
+   "place_of_supply": "27",
+   "taxable_value": "6385.16",
+   "cgst": "574.66",
+   "sgst": "574.66",
+   "igst": "0.00",
+   "round_off": "-0.48",
+   "total": "7534.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "11",
+     "rate": "270.40",
+     "amount": "2974.40"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "4",
+     "rate": "852.69",
+     "amount": "3410.76"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_136.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0136",
+   "invoice_date": "2026-10-10",
+   "place_of_supply": "09",
+   "taxable_value": "20381.40",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "3668.66",
+   "round_off": "-0.06",
+   "total": "24050.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "20",
+     "rate": "713.25",
+     "amount": "14265.00"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "12",
+     "rate": "509.70",
+     "amount": "6116.40"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_137.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0137",
+   "invoice_date": "2026-08-22",
+   "place_of_supply": "07",
+   "taxable_value": "26115.01",
+   "cgst": "2350.35",
+   "sgst": "2350.35",
+   "igst": "0.00",
+   "round_off": "0.29",
+   "total": "30816.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "17",
+     "rate": "612.64",
+     "amount": "10414.88"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "13",
+     "rate": "866.33",
+     "amount": "11262.29"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "12",
+     "rate": "369.82",
+     "amount": "4437.84"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_138.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0138",
+   "invoice_date": "2026-08-04",
+   "place_of_supply": "27",
+   "taxable_value": "3391.94",
+   "cgst": "305.27",
+   "sgst": "305.27",
+   "igst": "0.00",
+   "round_off": "-0.48",
+   "total": "4002.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "4",
+     "rate": "359.49",
+     "amount": "1437.96"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "7",
+     "rate": "279.14",
+     "amount": "1953.98"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_139.pdf",
+  "client": "Asha Traders",
+  "planted_error": "bad_checksum",
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZD",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0139",
+   "invoice_date": "2026-04-08",
+   "place_of_supply": "09",
+   "taxable_value": "13895.84",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2501.26",
+   "round_off": "-0.10",
+   "total": "16397.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "14",
+     "rate": "722.46",
+     "amount": "10114.44"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "7",
+     "rate": "540.20",
+     "amount": "3781.40"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_140.jpg",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0140",
+   "invoice_date": "2026-07-11",
+   "place_of_supply": "07",
+   "taxable_value": "1339.52",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "241.12",
+   "round_off": "0.36",
+   "total": "1581.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "4",
+     "rate": "334.88",
+     "amount": "1339.52"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_141.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0141",
+   "invoice_date": "2026-11-16",
+   "place_of_supply": "27",
+   "taxable_value": "10040.49",
+   "cgst": "903.64",
+   "sgst": "903.64",
+   "igst": "0.00",
+   "round_off": "0.23",
+   "total": "11848.00",
+   "line_items": [
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "14",
+     "rate": "358.02",
+     "amount": "5012.28"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "11",
+     "rate": "457.11",
+     "amount": "5028.21"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_142.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0142",
+   "invoice_date": "2026-07-27",
+   "place_of_supply": "09",
+   "taxable_value": "2722.50",
+   "cgst": "245.03",
+   "sgst": "245.03",
+   "igst": "0.00",
+   "round_off": "0.44",
+   "total": "3213.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "11",
+     "rate": "247.50",
+     "amount": "2722.50"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_143.pdf",
+  "client": "Bharat Foods",
+  "planted_error": "tax_split",
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0143",
+   "invoice_date": "2026-08-31",
+   "place_of_supply": "07",
+   "taxable_value": "13385.91",
+   "cgst": "1204.73",
+   "sgst": "1204.73",
+   "igst": "0.00",
+   "round_off": "-0.37",
+   "total": "15795.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "7",
+     "rate": "776.73",
+     "amount": "5437.11"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "16",
+     "rate": "496.80",
+     "amount": "7948.80"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_144.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0144",
+   "invoice_date": "2026-05-09",
+   "place_of_supply": "27",
+   "taxable_value": "4322.88",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "778.12",
+   "round_off": "0.00",
+   "total": "5101.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "12",
+     "rate": "360.24",
+     "amount": "4322.88"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_145.jpg",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0145",
+   "invoice_date": "2026-07-18",
+   "place_of_supply": "09",
+   "taxable_value": "1505.32",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "270.96",
+   "round_off": "-0.28",
+   "total": "1776.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "5",
+     "rate": "169.49",
+     "amount": "847.45"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "1",
+     "rate": "657.87",
+     "amount": "657.87"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_146.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0146",
+   "invoice_date": "2026-04-13",
+   "place_of_supply": "07",
+   "taxable_value": "12250.02",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "2205.00",
+   "round_off": "-0.02",
+   "total": "14455.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "15",
+     "rate": "673.34",
+     "amount": "10100.10"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "12",
+     "rate": "179.16",
+     "amount": "2149.92"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_147.pdf",
+  "client": "Chitra Textiles",
+  "planted_error": "wrong_total",
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0147",
+   "invoice_date": "2026-09-30",
+   "place_of_supply": "27",
+   "taxable_value": "1155.60",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "208.00",
+   "round_off": "0.40",
+   "total": "1464.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "3",
+     "rate": "385.20",
+     "amount": "1155.60"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_148.pdf",
+  "client": "Asha Traders",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Sahyadri Supplies",
+   "supplier_gstin": "27AAACS1002A1ZC",
+   "buyer_gstin": "09AABCA1234F1Z7",
+   "invoice_number": "INV/26-27/0148",
+   "invoice_date": "2026-10-20",
+   "place_of_supply": "09",
+   "taxable_value": "20387.77",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "3669.80",
+   "round_off": "0.43",
+   "total": "24058.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "12",
+     "rate": "271.36",
+     "amount": "3256.32"
+    },
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "1",
+     "rate": "235.65",
+     "amount": "235.65"
+    },
+    {
+     "description": "Cotton cloth roll",
+     "hsn": "5208",
+     "quantity": "20",
+     "rate": "844.79",
+     "amount": "16895.80"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_149.pdf",
+  "client": "Bharat Foods",
+  "planted_error": null,
+  "expected": {
+   "supplier_name": "Kiran Hardware",
+   "supplier_gstin": "07AAACK1001A1ZN",
+   "buyer_gstin": "07AABCB5678K1ZB",
+   "invoice_number": "INV/26-27/0149",
+   "invoice_date": "2026-11-11",
+   "place_of_supply": "07",
+   "taxable_value": "5990.25",
+   "cgst": "539.12",
+   "sgst": "539.12",
+   "igst": "0.00",
+   "round_off": "-0.49",
+   "total": "7068.00",
+   "line_items": [
+    {
+     "description": "Steel bolts box",
+     "hsn": "7318",
+     "quantity": "8",
+     "rate": "528.27",
+     "amount": "4226.16"
+    },
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "3",
+     "rate": "588.03",
+     "amount": "1764.09"
+    }
+   ]
+  }
+ },
+ {
+  "file": "invoice_150.jpg",
+  "client": "Chitra Textiles",
+  "planted_error": "duplicate",
+  "expected": {
+   "supplier_name": "Meera Paper Co",
+   "supplier_gstin": "09AAACM1000A1ZI",
+   "buyer_gstin": "27AABCC9012M1ZK",
+   "invoice_number": "INV/26-27/0144",
+   "invoice_date": "2026-05-09",
+   "place_of_supply": "27",
+   "taxable_value": "4322.88",
+   "cgst": "0.00",
+   "sgst": "0.00",
+   "igst": "778.12",
+   "round_off": "0.00",
+   "total": "5101.00",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "hsn": "4802",
+     "quantity": "12",
+     "rate": "360.24",
+     "amount": "4322.88"
+    }
+   ]
+  }
+ }
+]
