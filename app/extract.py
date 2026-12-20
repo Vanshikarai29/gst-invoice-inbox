@@ -129,9 +129,10 @@ def extract_offline(text: str) -> "Invoice":
     """Without a Gemini key, read only the layout of the sample invoices."""
     parsed = parse_sample_layout(text)
     if not parsed:
-        raise ExtractionError("No Gemini key is set, and this invoice is not in the sample layout. "
+        raise ExtractionError("No Gemini key is set, and this is not a clear copy of the sample layout "
+                              "(it may be another invoice, or a scan that was hard to read). "
                               "Add GEMINI_API_KEY to .env to read other invoices.")
-    log.warning("Read in offline mode (no Gemini key)")
+    log.info("Read in offline mode (no Gemini key)")
     return Invoice.model_validate(parsed)
 
 
