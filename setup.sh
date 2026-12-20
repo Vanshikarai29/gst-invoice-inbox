@@ -25,6 +25,6 @@ if [ ! -f .env ]; then
   fi
 fi
 
-.venv/bin/python -m tools.seed
+.venv/bin/python -m tools.seed "$@"
 echo "Starting at http://127.0.0.1:8000 (press Ctrl+C to stop)"
 exec .venv/bin/python -m uvicorn app.main:app --env-file .env

@@ -1,5 +1,6 @@
 # One command: environment, packages, sample data, then start the app.
 # Run with: powershell -ExecutionPolicy Bypass -File .\setup.ps1
+param([switch]$Pipeline)
 $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 
@@ -31,7 +32,9 @@ if (-not (Get-Command tesseract -ErrorAction SilentlyContinue) -and -not (Select
     else { Write-Warning "Tesseract is not installed, so photos and scans will fail. Install it from https://github.com/UB-Mannheim/tesseract/wiki" }
 }
 
-.venv\Scripts\python -m tools.seed
+$seedArgs = @()
+if ($Pipeline) { $seedArgs += "--pipeline" }
+.venv\Scripts\python -m tools.seed @seedArgs
 Check "Loading the sample data"
 Write-Host "Starting at http://127.0.0.1:8000 (press Ctrl+C to stop)"
 .venv\Scripts\python -m uvicorn app.main:app --env-file .env

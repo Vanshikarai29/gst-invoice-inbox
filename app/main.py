@@ -1,4 +1,5 @@
 import logging
+import os
 import re
 import uuid
 from contextlib import asynccontextmanager
@@ -157,6 +158,7 @@ def home(request: Request, page: int = 1, status: str = "", user=Depends(current
             f"SELECT status, COUNT(*) FROM documents d WHERE d.client_id IN ({marks(ids)}) GROUP BY status", ids)}
     return templates.TemplateResponse(request, "home.html", {
         "user": user, "clients": clients, "documents": documents, "counts": counts, "statuses": STATUSES,
+        "offline": not os.getenv("GEMINI_API_KEY"),
         "status": status if status in STATUSES else "", "page": page, "total": total,
         "pages": max(-(-total // PAGE_SIZE), 1)})
 

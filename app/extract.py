@@ -1,5 +1,6 @@
 """Turn a PDF or image into a schema-checked invoice using Gemini."""
 import io
+import logging
 import os
 import re
 import time
@@ -10,8 +11,10 @@ import pytesseract
 from PIL import Image, ImageOps
 
 from app.gstin import is_valid, repair
+from app.offline import parse_sample_layout
 from pydantic import BaseModel
 
+log = logging.getLogger("uvicorn.error")
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 RETRYABLE = {429, 500, 503}
 PROMPT = ("Extract this Indian GST purchase invoice. Copy values exactly as printed, even if they "
@@ -122,10 +125,20 @@ def repair_gstins(invoice: "Invoice") -> list[tuple[str, str, str]]:
     return changes
 
 
+def extract_offline(text: str) -> "Invoice":
+    """Without a Gemini key, read only the layout of the sample invoices."""
+    parsed = parse_sample_layout(text)
+    if not parsed:
+        raise ExtractionError("No Gemini key is set, and this invoice is not in the sample layout. "
+                              "Add GEMINI_API_KEY to .env to read other invoices.")
+    log.warning("Read in offline mode (no Gemini key)")
+    return Invoice.model_validate(parsed)
+
+
 def extract(text: str) -> Invoice:
     key = os.getenv("GEMINI_API_KEY")
     if not key:
-        raise ExtractionError("GEMINI_API_KEY is not set. Add it to .env and restart.")
+        return extract_offline(text)
     body = {"contents": [{"parts": [{"text": PROMPT + text}]}],
             "generationConfig": {"responseMimeType": "application/json",
                                  "responseJsonSchema": Invoice.model_json_schema()}}

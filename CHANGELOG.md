@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 - 2026-12-20
+- Offline mode: without a Gemini key the app reads the sample invoice layout with a rule-based reader and shows a notice.
+- `--pipeline` option (and `-Pipeline` for setup.ps1) sends all 150 samples through the real upload path.
+- The accuracy tool now refuses to run without a Gemini key, since it measures Gemini.
+- README states the Python requirement (3.12 or newer) separately from the versions it was tested on.
+
 ## 0.1.0 - 2026-12-17
 - Upload PDFs, JPGs and PNGs, several at once, with checks on file type (by content) and size (10 MB).
 - Text PDFs are read directly. Scans and photos use Tesseract, trying small rotations, and Gemini structures the fields.

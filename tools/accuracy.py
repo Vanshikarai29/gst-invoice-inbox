@@ -2,6 +2,7 @@
 Usage: python -m tools.accuracy [--limit N] [--delay SECONDS]"""
 import argparse
 import json
+import os
 import time
 from decimal import Decimal, InvalidOperation
 
@@ -53,6 +54,8 @@ def main():
     parser.add_argument("--delay", type=float, default=1.0)
     parser.add_argument("--only", default="", help="only files ending like this, for example .jpg")
     args = parser.parse_args()
+    if not os.getenv("GEMINI_API_KEY"):
+        raise SystemExit("Set GEMINI_API_KEY first: this tool measures Gemini, not the offline reader.")
     rows = [r for r in json.loads((generate.OUT / "ground_truth.json").read_text())
             if r["file"].endswith(args.only)][:args.limit]
     right = dict.fromkeys(INVOICE_COLUMNS + ["line_items"], 0)

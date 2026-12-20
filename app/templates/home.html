@@ -1,4 +1,5 @@
 {% extends "base.html" %}{% block body %}
+{% if offline %}<p class="error"><b>Offline mode:</b> no Gemini key is set, so only the layout of the sample invoices can be read. Add a key to <code>.env</code> to read other invoices.</p>{% endif %}
 <div class="cards">{% for s in statuses %}<a class="card" href="/?status={{ s|urlencode }}"><b>{{ counts.get(s, 0) }}</b>{{ s }}</a>{% endfor %}</div>
 <form action="/upload" method="post" enctype="multipart/form-data"><fieldset><legend>Upload an invoice</legend>
 <label>Client <select name="client_id">{% for c in clients %}<option value="{{ c.id }}">{{ c.name }}</option>{% endfor %}</select></label>

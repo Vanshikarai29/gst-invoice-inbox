@@ -10,13 +10,15 @@ management screen (clients are created in `app/db.py`).
 **Privacy.** Invoice text is sent to Google's Gemini API to be read. Use a key and plan whose terms suit
 client data; the free tier may use content to improve Google's products. The sample invoices are synthetic.
 
-## Install (tested on Windows with Python 3.13 and Linux with Python 3.14)
+## Install
+Needs Python 3.12 or newer. Tested on Windows with Python 3.13 and on Linux with Python 3.14.
+
 1. Install Python 3.12 or newer and [Tesseract](https://github.com/UB-Mannheim/tesseract/wiki)
    (Linux: `sudo apt-get install tesseract-ocr`; macOS: `brew install tesseract`).
 2. In this folder run one command.
    Windows: `powershell -ExecutionPolicy Bypass -File .\setup.ps1`
    Linux/macOS: `sh setup.sh`
-3. When asked, paste your Gemini key from Google AI Studio, or press Enter to skip it. The script creates the
+3. When asked, paste your Gemini key from Google AI Studio, or press Enter to skip it (the app then runs in offline mode, described below). The script creates the
    environment, installs the packages, loads the sample data, prints four logins with random passwords once
    (also saved in `data/sample-logins.txt`) and starts the app. Open http://127.0.0.1:8000.
 
@@ -25,7 +27,14 @@ a virtual environment, `pip install -r requirements.txt`, copy `.env.example` to
 `python -m tools.seed`, then `python -m uvicorn app.main:app --env-file .env`. On Windows, set `TESSERACT_CMD` in
 `.env` if Tesseract is not on your PATH (the script does this for the default install folder).
 
-The sample invoices are loaded from the generator's known values, so they need no key. Only new uploads use Gemini.
+**Sample data.** By default the 150 sample invoices are loaded from the generator's known values, so the install is
+fast and needs no key. To send every sample file through the real upload path instead (text or OCR, extraction,
+GSTIN repair, checks), add an option to the setup command: `powershell -ExecutionPolicy Bypass -File .\setup.ps1 -Pipeline`
+or `sh setup.sh --pipeline`. With a Gemini key this calls Gemini 150 times (about ten minutes and some quota). Without
+a key it uses the offline reader. Photos need Tesseract; any that cannot be read show as failed.
+
+**Offline mode.** Without a Gemini key the app reads only the layout of the sample invoices, using a simple rule-based
+reader, and says so on the home page. Any other invoice shows an error asking for a key. Real invoices need Gemini.
 
 ## Use
 1. Sign in. `admin` sees every client; `asha`, `bharat` and `chitra` see only their own client.
