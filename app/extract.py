@@ -103,6 +103,7 @@ def read_document(content: bytes) -> tuple[str, bool]:
     except ExtractionError:
         raise
     except Exception as exc:
+        log.warning("Could not open the file: %r", exc)
         raise ExtractionError("This file could not be opened. Check that it is not damaged or locked.") from exc
     if not text.strip():
         raise ExtractionError("No text was found. Upload a clearer scan.")
